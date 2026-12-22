@@ -45,18 +45,10 @@ const APPS = [
       'GPT Plus: limit jauh lebih banyak dari GPT Go + fitur lebih lengkap',
     ],
     plans: [
-      { group: 'GPT Go — Sharing 8 User', info: 'Paling hemat. 1 akun dipakai 8 orang, limit dibagi bersama.',
+      { group: 'GPT Go — Sharing 5-8 User', info: 'Paling hemat. 1 akun dipakai 5-8 orang, limit dibagi bersama.',
         items: [
           { d: '1 Minggu', p: 15000 },
           { d: '1 Bulan',  p: 40000 },
-        ] },
-      { group: 'GPT Go — Sharing 3 User', info: 'Lebih lega, 1 akun hanya 3 orang. Limit dipastikan masih banyak saat diberikan.',
-        items: [
-          { d: '1 Hari',   p: 25000 },
-          { d: '3 Hari',   p: 40000 },
-          { d: '1 Minggu', p: 60000 },
-          { d: '1 Bulan',  p: 110000 },
-        ] },
       { group: 'GPT Go — Private', info: 'Akun khusus untuk kamu sendiri, maks login 8 device. Boleh pakai Codex.',
         items: [
           { d: '1 Minggu', p: 55000 },
@@ -85,8 +77,7 @@ const APPS = [
         ] },
     ],
     notes: [
-      'Sharing 8U tidak menerima komplain limit, meskipun beli 1 hari',
-      'Sharing 3U: limit dipastikan masih banyak sebelum dijual. Jika habis di tengah jalan, itu risiko pemakaian & bukan kesalahan toko',
+      'Sharing 5U-8U tidak menerima komplain limit, meskipun beli 1 hari',
       'Sharing = akun seller, maks login 1 device & jangan keluar-masuk. Private maks login 8 device',
       'Akun sharing DILARANG memakai Codex. Butuh Codex? Pilih paket Private',
       'ChatGPT Plus memiliki limit lebih banyak dari GPT Go',
@@ -125,10 +116,6 @@ const APPS = [
           { d: '3 Hari',   p: 170000 },
           { d: '7 Hari',   p: 220000 },
         ] },
-      { group: 'Claude Max 5x', info: 'Limit ±25x versi gratis, cocok untuk heavy user & coding.',
-        items: [
-          { d: '1 Bulan',  p: 1000000, f: '3–5 user' },
-        ] },
     ],
     notes: [
       'Akun resmi & legal, bisa perpanjang di bulan selanjutnya',
@@ -159,10 +146,10 @@ const APPS = [
         ] },
       { group: 'Gemini Pro', info: 'Limit 4x lebih tinggi, fitur lengkap + 5 TB storage.',
         items: [
-          { d: '1 Bulan', p: 30000 },
-          { d: '3 Bulan', p: 55000 },
-          { d: '1 Tahun', p: 120000 },
-          { d: '2 Tahun', p: 150000 },
+          { d: '1 Bulan', p: 45000 },
+          { d: '3 Bulan', p: 110000 },
+          { d: '1 Tahun', p: 350000 },
+          { d: '2 Tahun', p: 650000 },
         ] },
       { group: 'Gemini Ultra', info: 'Paket tertinggi untuk kebutuhan profesional.',
         items: [
@@ -171,7 +158,6 @@ const APPS = [
         ] },
     ],
     notes: [
-      'Khusus reseller (min. 5 transaksi/bulan) diberi akun head dari toko, bisa keluar-masukkan 5 email sekaligus',
       'Plus limit 2x lebih tinggi, Pro limit 4x lebih tinggi',
       'Plus fitur terbatas, Pro fitur diperluas',
       'Plus bonus Google Drive 400 GB, Pro bonus 5 TB',
@@ -822,16 +808,16 @@ const APPS = [
       { group: 'Zoom 3000 Peserta', info: 'Harga dapat berubah sewaktu-waktu.',
         items: [
           { d: '1 Jam',  p: 1000000 },
-          { d: '1 Hari', p: 1500000 },
-          { d: '3 Hari', p: 2000000 },
-          { d: '7 Hari', p: 3000000 },
+          { d: '1 Hari', p: 2500000 },
+          { d: '3 Hari', p: 4500000 },
+          { d: '7 Hari', p: 6500000 },
         ] },
       { group: 'Zoom 5000 Peserta', info: 'Harga dapat berubah sewaktu-waktu.',
         items: [
           { d: '1 Jam',  p: 1500000 },
-          { d: '1 Hari', p: 2000000 },
-          { d: '3 Hari', p: 2500000 },
-          { d: '7 Hari', p: 3500000 },
+          { d: '1 Hari', p: 3000000 },
+          { d: '3 Hari', p: 6000000 },
+          { d: '7 Hari', p: 10000000 },
         ] },
     ],
     notes: [
@@ -884,13 +870,13 @@ const APPS = [
     plans: [
       { group: 'CapCut Pro — Sharing', info: 'Akun dipakai bersama.',
         items: [
-          { d: '1 Hari', p: 8000 },
-          { d: '3 Hari', p: 12000 },
-          { d: '7 Hari', p: 17000 },
+          { d: '1 Hari', p: 10000 },
+          { d: '3 Hari', p: 14000 },
+          { d: '7 Hari', p: 20000 },
         ] },
       { group: 'CapCut Pro — Private', info: 'Akun untuk kamu sendiri.',
         items: [
-          { d: '1 Hari',  p: 10000 },
+          { d: '1 Hari',  p: 12000 },
           { d: '3 Hari',  p: 18000 },
           { d: '7 Hari',  p: 25000 },
           { d: '1 Bulan', p: 50000, f: 'Email seller' },
