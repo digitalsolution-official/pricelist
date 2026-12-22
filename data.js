@@ -1,7 +1,7 @@
 /* =====================================================================
    DATA PRICELIST — EDIT DI SINI SAJA
    ---------------------------------------------------------------------
-   • Ganti harga  : ubah angka p (tanpa titik). Contoh  p: 25000 
+   • Ganti harga  : ubah angka p (tanpa titik). Contoh  p: 25000
    • Harga "tanya admin" : isi  p: null
    • Hapus plan   : hapus satu baris { d: ..., p: ... },
    • Tambah plan  : salin satu baris lalu ubah isinya
