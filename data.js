@@ -2765,29 +2765,6 @@ const APPS = [
   },
 
   {
-    id: "academi", name: "Academi (Cek Turnitin & AI)", cat: 'ai', domain: "academi.cx",
-    logo: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIAAAACACAMAAAD04JH5AAAAY1BMVEUAAAD////w8PCUlJT6+vp2dna/v7+ysrIFBQWcnJypqana2tqXl5ff39+goKDU1NQ1NTWIiIgjIyNAQEC4uLgcHBzo6OgtLS07Ozt9fX0XFxdwcHBGRkZSUlKOjo5eXl7JycnJ0zX4AAACgUlEQVR4nO2aa5eCIBBAwZQ0M81XWm35/3/l2stAQGxl2D175vYt5cydcUDJCEEQBEEQBEEQBPmvhL8tAEyRetPUZZABxq9iaiYJwOJn6Yz4PRugRsjm5H9nDRK/mpn/DYirUCTz49PEfifO6j/AEjSfxafM8oo09F+9G9gI7PoPqweB2mp4kg/9N93fzdAnntX4XP8ZJlhWQwjk3PU3zfA1gEDB959JYGVf4CDMf/cCB3H9cy4wXv9cC+Tj9cexQCGtf24Fcvn+U7oUUD1/uKxAo7r/7twJKJ8/vLMzgbMqf+/LNMyeQHC/ya4FLubnHICl+APC0L1AxBgrS/bk6lxgJ06RyrVAKcTfEtc9sBHiR8SxQLiW8rcpcG2DF61y9onx/YhYFQgJo/4LmuaKUxT1tyzAERfSGcJxf/X6GkiAxqMahOr84QRo2giHVf0HK0CTgy6+H3ED4QRoWg1HdfWHFaDJqxPF/tsKAyEFaHy8H5rIH1iApv2KFIrr//gRDVbgVgN9/7kQoJ18/4MWKK++UoVK/QckwEirM5DqDyRATmoDRf6EbCEElDWQ++8OSAUI2csGyvzBBKSroMkfTmBcA118CIHnL54Bb7DSDoQT4GqgrT+swNtAnz+swPMqTOUPLPCowWR8YIHbbJyqPwFZCYXf/VtDfOgKmEEBFICeBUYi6wJdZT6bY2NdwJN35hMcO+sC0s58kmHXsFzgvQGLo2AWp9OlGwYtfXEZkj1948+EG7L81e2XR5fQLgzf05mj6EkacwAT2ZISWCgAEbrgQ0xvlmZy+WkNyqMdAXL98F8LD7y9pfA9h4BpN+cakpXptRKCIAiCIAiCIAjyR/gGnuId2K3axBsAAAAASUVORK5CYII=",
-    tagline: "Cek kemiripan & deteksi AI untuk tugas",
-    desc: "Academi adalah layanan cek tugas/makalah yang menggabungkan laporan kemiripan ala Turnitin dan deteksi tulisan AI dalam satu tempat. Kamu bisa memeriksa dokumen sebelum dikumpulkan untuk melihat bagian yang mirip sumber lain dan seberapa besar teks terdeteksi AI, lalu memperbaikinya lebih dulu. Paket privatnya tanpa batas cek bulanan, dengan batas harian yang reset tiap hari.",
-    features: [
-      "Laporan kemiripan + deteksi tulisan AI sekaligus",
-      "Cek sebelum tugas dikumpulkan",
-      "Tanpa batas bulanan, batas harian reset tiap hari",
-      "Cocok untuk makalah, skripsi, dan karya ilmiah",
-    ],
-    plans: [
-      { group: "Academi (Cek Turnitin & AI)", info: 'Harga dan durasi tanya admin.',
-        items: [
-          { d: 'Paket Premium', p: null, f: 'Tanya admin' },
-        ] },
-    ],
-    notes: [
-      "Cocok untuk mahasiswa dan penulis karya ilmiah",
-      'Harga dan ketersediaan tanya admin',
-    ],
-  },
-
-  {
     id: "nopecha", name: "NopeCHA (CAPTCHA Solver)", cat: 'ai', domain: "nopecha.com",
     logo: "data:image/png;base64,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",
     tagline: "Pemecah CAPTCHA otomatis via API/ekstensi",
