@@ -2345,6 +2345,56 @@ const APPS = [
       "Sebelum membeli, pastikan laptop/PC kuat dengan game yang mau dimainkan",
     ],
   },
+
+  {
+    id: "turnitin", name: "Turnitin", cat: 'edu', domain: "turnitin.com", badge: "Best Seller",
+    logo: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIAAAACACAMAAAD04JH5AAAAGFBMVEVHcEwAlv8Alv8Alf8Alv8Alv8Alv8Alv+8JK2lAAAAB3RSTlMA4oojU7s9dppTuQAAAsxJREFUeJztm9tywyAMRMO1///HbToGhC1iQKLb8bB9qie2DovELc7rtbXVKRf9rKJC+BjM17SMvPVhPvqPghhA0HoNACeMLwawwvhiAGl8aRJ6MYDQAVkFbIC3hDlAAOyIVgCM3BafA2DQAHAH0AAODgDPATTAdgDuwAYgAEMP2gAb4DkAEQ1AHBhaXq9wAAOAd2DyQYpLsiwLAZjVBtgAG+A5AGQgOoYjVusAyIM+aCFA3zGhv9w3u5y/qO+g9vqVgBpA3ynd9b6oBdAVnwmh5kBXfGapouWA6wJgVgpaDswWgZoDs0Wg5oCLlXge4643qlVBjcMbwC2X1aqAKja+vuIAVjjQnBa45fICB9pf3zFFsMKBU3zyL5ODCxw4FYCJnwOoO3CKH0hFsPO9tgOnArR0jGQ3rcoO1Alo3llnKc3nOxQA6lVBrC9xRaAMUE1Jv+2nAdg3JFQB6g7wp2vcTKAMUFXA0eOlCvmDE00Ax8S/KwJVAJqBOdpNEWgC0Dmo9Hd5PlsEmgA0A0u+cdfWAFADiNt3j9cDIBlA0q3kYGPnpwZAS4CYbTmqJQD0/QX2Mp+DK3ZGldd/BkAGQTrku2CS+CJQAygtrfvauXj8lUv1S3w6AKQGGy0tau/iBAC3yc5+VhGg+HhrQPsoQ/Ii08hDmgYMHfPXKq7eG9AEaNVJj7KrHQYMbdw6VWq5MdpQtXJQckpY1vYdH24BdLA3lSu7x0W+CCQJQBrV0Qp+72xF8XOjeprhmBNs8SvVCUD+ZvKkkquSPBIp9aSsIxUAUPETAOY7n/8EACuCVAVwAFwXWHQVwAHSGgM2EqYZTrCmESpoTOoSeXQf4MdCi7YgL7Q0fi82JQ/vhLwsQ1VC7gTYlJRPqQwqE8vBA2pEJHsOj8kE8isLI9zrzIoeOQUbARCu2vxiZicfRk6Mlsh5a6AAB4W3sGFxa4G+AeatWOk3MpYKAAAAAElFTkSuQmCC",
+    tagline: "Cek plagiasi, no repository",
+    desc: "Jasa cek plagiasi Turnitin sekali cek. Kirim file ke admin, dokumen tidak tersimpan di repository dan tidak bocor ke publik.",
+    features: [
+      "Sistem no repository, dokumen tidak bocor ke publik/tersimpan di server luar",
+      "Cek tanpa batas halaman & bisa semua bahasa",
+      "Bebas pilih tampilan lama/baru v1 v2, bisa request",
+      "Filter bibliography, quotes, matches",
+    ],
+    plans: [
+      { group: "Cek Turnitin", info: "Kirim ke admin file yang ingin diperiksa.",
+        items: [
+          { d: "Sekali cek", p: 13000 },
+        ] },
+    ],
+    notes: [
+      "Kirim ke admin file yang ingin diperiksa",
+      "Sistem no repository. Dokumen tidak akan bocor ke publik/tersimpan di server luar",
+      "Cek tanpa batas halaman & bisa semua bahasa",
+      "Bebas pilih tampilan lama / baru v1 v2 bisa request",
+      "Filter bibliography, quotes, matches",
+    ],
+  },
+
+  {
+    id: "gptzero", name: "Cek AI GPT Zero", cat: 'edu', domain: "gptzero.me",
+    logo: "data:image/png;base64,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",
+    tagline: "Cek deteksi AI per karakter",
+    desc: "Jasa cek AI GPT Zero untuk memeriksa seberapa besar teks terdeteksi AI, harga per rentang karakter.",
+    features: [
+      "Cek tanpa batas halaman & bisa semua bahasa",
+      "Filter bibliography, quotes, matches",
+    ],
+    plans: [
+      { group: "Cek AI GPT Zero", info: "Kirim ke admin file yang ingin diperiksa.",
+        items: [
+          { d: "1–50k karakter", p: 6000 },
+          { d: "50k–100k karakter", p: 8000 },
+          { d: "100k–150k karakter", p: 10000 },
+        ] },
+    ],
+    notes: [
+      "Kirim ke admin file yang ingin diperiksa",
+      "Cek tanpa batas halaman & bisa semua bahasa",
+      "Filter bibliography, quotes, matches",
+    ],
+  },
 ];
 
 /* Logo tambahan 30 produk KHUSUS AI (favicon resmi tiap domain, 23 Des 2026).
