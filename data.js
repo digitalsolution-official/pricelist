@@ -26,7 +26,7 @@ const CATEGORIES = [
   { id: 'edu',       name: 'Edu Needs',               short: 'Edu',       icon: 'book',   desc: 'Belajar, menulis, meeting & produktivitas' },
   { id: 'joki',      name: 'Joki Tugas',              short: 'Joki',      icon: 'joki',   desc: 'Joki soal, makalah, skripsi, desain & video' },
   { id: 'editing',   name: 'Editing',                 short: 'Editing',   icon: 'edit',   desc: 'Edit foto, video, desain & animasi' },
-  { id: 'games',     name: 'Games',                   short: 'Games',     icon: 'game',   desc: 'Top up & layanan game', soon: true },
+  { id: 'games',     name: 'Games',                   short: 'Games',     icon: 'game',   desc: 'Top up & layanan game' },
   { id: 'others',    name: 'Others',                  short: 'Others',    icon: 'grid',   desc: 'Utilitas, storage & komunitas' },
 ];
 
@@ -2179,6 +2179,170 @@ const APPS = [
       "Sistem DP minimal 30%, pelunasan sebelum hasil dikirim",
       "Khusus mahasiswa tingkat akhir, karya lomba, jurusan menyangkut keselamatan nyawa/legalitas hukum, dan kebutuhan komersil/lembaga, harga bisa naik karena menyewa jasa profesional",
       "Standar halaman: A4, Times New Roman 12, justified, spasi 1,5, margin 4433 (1 halaman ±300 kata)",
+    ],
+  },
+
+  /* ===================================================================
+     GAMES
+     =================================================================== */
+  {
+    id: "mobile-legends", name: "Mobile Legends", cat: 'games', domain: "mobilelegends.com", badge: "Best Seller",
+    logo: "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBxISEhAUEA8WFRUWGBkaFRYVGB8XGRYbFxsWFhYZFhUdHSggGBslHhcXITMiJSktMS43Fx8zODMsOygwLisBCgoKDg0OGxAQGjYhICYyLTUuLTczLi83MC8tLS0tNy0yLSstLS01LS0rLS0tMCsvLS0xMi0rLy8tLS8vKy01K//AABEIAHgAeAMBEQACEQEDEQH/xAAbAAACAgMBAAAAAAAAAAAAAAACBgQFAAMHAf/EAEAQAAEDAQQGBQkGBQUAAAAAAAEAAgMRBAUGMRIhQVFhcTJykbHBEyI0UmKBobLRByOCkuHwFiRCwtIVM0Njc//EABsBAAIDAQEBAAAAAAAAAAAAAAEGAwQFAAIH/8QANxEAAQMCAQkFBwUAAwAAAAAAAQACAwQRBRIhMUFRcYGx0TJhkaHhExUiMzTB8BQjJFLxQmJy/9oADAMBAAIRAxEAPwDuK5csXLl49wAJJoBmTkEC4NFzmCIBJsFR2nFMLSQ0OfTaNQ7Tr+Cxpsdp2GzQXcvzgtCPDJXC7syiMxFNK4MghFTvOlTjsAVMYzUVDsiCPP49FOcPiiblSuzeHVWsUegA61Tgu3EhrBybq0uZWoxnshl1clzvsPDNfiqTnZZyYWWHifFa5sRWduTi7qj60UUmN0jNBJ3DrZe24fM7SLIosQ2c5vLebT4VRZjdI7S628H7XQdQTjVdSo7yhOUzPe4D4FW219M7RIPEfdQGmlGlp8FubamHKRp/EFKKiE6HjxC8GN40govKN9Ydq9+0ZtXnJOxA+1xjORo5uCjdVQM7TwOIXsRPOhp8FGlviBv/ACA8gT+ipyYxRx6X33XPopW0czv+Kif64Xu0YIiSdru8gbPeqHvx87/Z0sdz39Bq4qx+hDG5UrrK0s0bgPPdpOOdNQHABbVPHI0XldlO8AO4D7nOqUjmk/CLBblYUa1Wm0Nja57zRozKjllZEwvebAL3HG6Rwa0Z0iX1fb5zQVbGMm7+Lt5SbX4i+qdYZm7OqYqWjbCLnO7b0VYCsxXFLsl4SRhwjdo6WZAFfzZhWIauWFpbGbX07fHSoJIGSEF4vZanSEmriSd51ntVdznON3G5UgaALBYCvC5egoLkQKCCIFBBECggiBXIKXd9hfK6jRq2nYFao6GWqfksGbWdQ/NignnbE27k32CwsibRo17TtKeqKhipGZLBn1nWfzYsKad0rruUpXFCsXLkg4mvfy0miw/dsOr2jtd9P1SditcaiTIb2R5nb0TJQUvsmZTu0fLuVMCslXkQKC5bYYy4gNBJOQGsosY57slouV4c4NFybK6Fx+TZ5S0v0RsY3W4nYK5A9q1fdXsY/a1LrDYNJ7tnNUP1vtH5EIudupVDnAk0FBsGdPesd1iSQLBXgCBnWAryuXoKC5ECggiBQQVndF1OmNcmDN2/gOK08PwuSrdc5m6z9gqdTVNhFtJ2Jws1nbG0NYKAfup3lO0EEcDAyMWCwpJHSOynFbVMvCB8oBAJ1nIcs/co3Sta4NJznQF6DSQTsVTiq3+SgOiaOf5o4esezvVDFakwwG2k5uquYfB7WbPoGdc+BSamZECggrO5rnktB1amDN5y5DeVdosPkqnZszdZ/NaqVVWyAZ852J5u67I4BSNuva463HmfBN9LRxUzbRjjrS9PUyTG7jwSlii3+UmLQfNj1Dn/AFHt1e5K2MVRmnLBobm46+i28Pg9nFlHSVTgrIV5ECggiBQQXoKC5X1yXGZKPlBDNg2u+gW5huDme0k2Zuzb6LNq60R/CzTyTYxgaAAKAZAbE3ta1gDWiwCxCSTcol6QVdet6thFM3nJu7ieCy8RxOOkbYZ3ah9yrVNSumN9A2qLh3Sf5SV5qSdEcANZpw1jsVPBMuYvqZTcnMN2nw0KauyWZMTdGlQMe9CHrO7gjj3YZvKsYR2nbgk0FLK3VcYduc2h5qaMbTS3muQHZmtHDqA1T85s0aeio1tWIG5tJ0LoEELWNDWNAaNQATjHG2Noa0WAS095ecpxuVlol0Wvd6oJ7BVdI/IYXbASuY3KcG7Uj3PdJtLZnaVHCmidhcak1+Hak+ioDWMkffPq3phqaoU7mttm17lVyxOY4tcKEaiCsuSNzHFrhYhXGuDhlNzheArwiiaha6BTVceH6UfONexh2cXfRM+G4Na0s43N69PFY1XX3+CLx6JlTIslYuXKlvu+vJVZHrftOxtdfvKw8UxYU94o+3y9VoUlH7T43aOaVXyFxJcak5kpNe5z3FzjclbQaALBN+Gh9w3m7vTtgQ/hjeeawq/5x4Kpx/0Ies7uChx3sM3lW8H7TtwSYCllbybMBSedMN4aewkeK38Bd8bx3D881jYu34WnenJMqwlX4gk0bPMfZI/N5viqWIuyaV57ueZWaNuVO0d/JQ8HR0s4PrOcf7fBVsFZk0oO0np9lPibrz22AdUeILlE7dJmqQDV7Q3HwK7E8OFS3KZ2x593RCirDCcl3ZPkkpkDy7QDTpVpo0115JQET3P9mBn2LfL2huUTm2pzuK4RFR8lHSfBvLeeKbMOwptP+5Jndy9e/wAFg1dcZfhZmbzV2tlZ6xcuWLlyRb+dW0S8x8AAkLFjesf+agmOjFoGqCCs1WU54a/2G83d6eMD+jbvPNYFf848FUfaB0IOs7uCgx3sM3lXMH7TtwSWClpbqZcCP+/eN8Z+DmrZwM2qCO77hZeLD9kHv+xT2mpLqqMVmlll/D8zVm4sf4j+HMK7hw/kN48iswm4GyxU2aVfzOK7CCP0jLd/MrsRB/UO4cgrdaSpLS2zMDy8MGmRQu2kBRCGMPMgHxHWvZkeWhhObYtylXhBNK1oLnEADMleHvaxpc42AXprS42aLlexvDgCMiARyOsIscHNDhoKDgWmxRL0gkG+z9/N1kgYn9XJvTLSfJbuUMFUFYTrhn0dvN3enfA/o27zzS/iHzzwVR9oPQg6zu4KHHewzeVcwftu3BJQKWlvJhwQf5n8DvBauDfU8Cs3FR+xxC6Am1LSqMVj+Vl/D8zVnYsL0j+HMK7hx/kN48iky5b3fZ31Gtp6Td/LcUsUVa+lfcZxrH5rW7VUrZ22OnUV0OxWtkrA+M1B+HAjYU5wTsmYHsNwlmWJ0TslwzrepVGo9utjIWl0jqD4k7gNpUFRURwMy5DYKWKF8rsloSNe98Pndr81g6LfE7yk2vxCSqdnzN1Dr3phpqRkA2nane6z9zD/AObPlCcKM3p4/wDyOSX6j5rt55qUrKhSBfnpE3WSDiYtVyb0zUnyW7lCBVBWE7YY9Hbzd3lO+CfRt3nml7EPnngqj7QuhB1ndwUGOdhm8q5g3bduCSQUtrfTBgj0kdV3gtTB/qeBWbiv0/ELoabUsqtxG2tmn6tewg+CpYiL0rx3K1RG1QzeuagpHTWrK5r2fZ31braek3YfoeKuUVa+lfducawqtVStnbY6dRTnacRQtiEgdpF3RYM67jup+6pnlxWBkIkBvfQNfHYsKOgldJkEWtrSVeF4PmfpSHkNjRuASlVVUlQ/LefRb0MDIW5LVGBVZTLpl2CkMI3MZ8oX0CkFoGD/AKjklKc3lce881JVhRJCxCKWmXmPlCRcWFqt/DkEy0WeBv5rVeCs1WU74X9HZzd3lO2CfSN3nml7EPnngqf7Q+hB1ndwUGOdhm8q7g3bfuCSAUuLfTHgQVtJ4Md3tHitbBh/I4H7LLxb5HEfddCTUlpRL3bWCcf9b/lKr1YvA8dx5KamNpmHvHNcsBSGnBECggiBXIIgUEETULXQK6nEzRa0bgB2L6KxuS0N2JOcbklGvSCRsVtpaHcQ0/CngkvGm2qydoHKyYsON4BxVSCshXU8YW9HZzd3lOuC/SN3nml3EPnngqb7RT5kHWd3BQ432Gbyr2C9p/BJLASQAKk5AbUugEmwW8SBnK6BhC4XQVllNHubQM9UEg6+OoJmwugdB+4/SRoS3iVa2b9tmgHSmZbCylotwrHIPYd3FRTC8bh3HkpIjaRu8LkwKQU5IgUFyIFBBECuQU+5IPKTwt9oE8hrPwCs0MXtKhje/lnVeqfkQud3LpafEpoJZQ0FziABrJOxeXvaxpc42AXprS42GlIF+3gJ5S5ooANEbyBXWe1I+JVYqZstosNATLSQGGPJOlQAVnqynrCvo7Obu8p1wX6Ru880u4j888FRY7LpZbPBG0ufQuoPaoBy6JVbF8qWRkTBc9f8V/CcmON8rzYdP9VrhvDbLOA99HS79jeDfqrdDhzYBlOzu5buqqVuIOnOS3M3nv6K/Wms1C94AJJAA1knUBzKBIAuUQCTYJHxJigyVjgNGZOfkXcBuHelrEMUMl44sw1nb6JgocNDLPl07NnqlgFYa1l6CggiBQXIgUEE24HsJq+YjVTRb/ce4e8phwOmNzMdw+6xcVmFhEN5TPbbayJpdI4AfE8ANpW9PURwNypDYLIihfK7JYLpGvu/HWg0HmxjJu/i7j3JQxDEX1RsMzdn3KYqSjbALnO7aqsFZiuIgUEF0S47KY4I2nOlTwLtdPdWifMOgMNM1h06TxzpXq5BJM5w/LLfDY2Ne+QDz35uOdBqAG4Ky2JrXF+s61E6VzmhmoalIUijWm12pkTC+Rwa0Zk/vWeC8SStjaXPNgvccbpHBrBcrneIcRvtBLW1bEMm7XcXfRKtdiDqg5Lczdm3emeioGwDKdndy3KkBWYr6IFBBECggvQUEFJsMAke1rnhg2ucaAAZ8zwUsMYkeGk2GslRSvLGkgXOxNNpxPHExsdlZUNFA52oc6Zk9i3JcXihYI6YXtrP50WRHhskri+c2vqS1a7Y+V2lI8uPHZyGwLBmmkmdlSG5WtHEyNuSwWC1AqFe16CggrzDF1mWQPcPMYanicwPr+q1cJoTPLlu7LfM7Oqz6+pETMkaT+XT2nJLqxcuUK9r0js7NOV3IDNx3AKCoqWQNynn1U9PTPndksHouaX3fclpfV5o0dFgyb9TxSpV1b6h13aNQTVS0jKdtm6dZVcCqatIgUEEQKCCIFBBECggvQUEEQKC5ECggiBXIK4uS4pJyCQWx7XHbwbv5rQosNkqTc5m7eio1VayEWGd2zqnyy2ZsbGsYKNGX68U4wwsiYGMFgEuSSOkcXO0rcpF4VXfV8CAUawySnoxsBJ5upkFVqaoQiwGU7UArdLSmY3JyW6yUkWi57fanmSSI1PrENDRuDSagLBfS1lS7Lc3xzeS3mVVHTNyGO8M/mpdmwJMenKxvKrj3BSMwWU9pwHn0UT8ZiHZaT5dVPiwGwdK0OPJoHeSrDcEb/yf5f6qzsadqZ5qS3A9n2yS9rf8VJ7lg/sfLoojjE2wefVG3BVmH9Up5uHg1EYLT7T4jogcXn2Dz6ov4Ms2+T8w+iPuan7/AB9F597T93h6rDgyzetJ+Yf4oHBafafH0R97T7B+cUJwXBskl7W/4rycDg/sfLoj73m2Dz6oHYKi2TP99D4LwcCi1OPkvQxeTW0LV/BIr6QadTx0lH7hF/meXqvfvg/08/RWdhwxZ49ZBkPt6x+Uau2quQYRTxZyMo9/RVJcSmkzA23K5AWpoVBerlyxcuX/2Q==",
+    tagline: "Top up diamond, WDP, bundle & joki rank",
+    desc: "Top up diamond Mobile Legends denom biasa dan combination, Weekly Diamond Pass, bundle, Twilight Card, plus joki pro player per bintang.",
+    features: [
+      "Data aman, bahan melimpah",
+      "Proses 1–2 jam, maks 24 jam",
+      "Bisa request hero untuk menaikkan MMR (joki)",
+    ],
+    plans: [
+      { group: "Denom Biasa", info: "Diamond double +Rp5.000.",
+        items: [
+          { d: "275 Diamond", p: 75000 },
+          { d: "565 Diamond", p: 145000 },
+          { d: "730 Diamond", p: 185000 },
+          { d: "840 Diamond", p: 215000 },
+          { d: "1155 Diamond", p: 275000 },
+          { d: "1765 Diamond", p: 400000 },
+          { d: "2040 Diamond", p: 465000 },
+          { d: "2380 Diamond", p: 540000 },
+          { d: "2975 Diamond", p: 650000 },
+          { d: "6000 Diamond", p: 1290000 },
+        ] },
+      { group: "Combination", info: "",
+        items: [
+          { d: "Weekly Diamond Pass (WDP)", p: 30000, f: "minimal 4" },
+          { d: "55 Diamond / Elite Bundle", p: 18000 },
+          { d: "165 Diamond", p: 45000 },
+          { d: "Epic Bundle", p: 80000 },
+          { d: "Elite + Epic Bundle", p: 95000 },
+          { d: "Twilight Card", p: 145000 },
+        ] },
+      { group: "Joki Pro Player", info: "Per bintang, bisa request hero untuk menaikkan MMR.",
+        items: [
+          { d: "Epic", p: 7000, f: "per bintang" },
+          { d: "Legend", p: 8000, f: "per bintang" },
+          { d: "Mythic", p: 9000, f: "per bintang" },
+          { d: "Honor", p: 10000, f: "per bintang" },
+          { d: "Glory", p: 11000, f: "per bintang" },
+          { d: "Immortal", p: 12000, f: "per bintang" },
+        ] },
+    ],
+    notes: [
+      "Proses 1–2 jam, maks 24 jam",
+      "Pastikan akun tidak bug KGM agar admin bisa login",
+      "Dilarang login ke akun selama proses (denda Rp20.000 jika melanggar)",
+      "Harga bisa berubah jika kurs naik, tanyakan terlebih dahulu",
+    ],
+  },
+
+  {
+    id: "free-fire", name: "Free Fire", cat: 'games', domain: "ff.garena.com",
+    logo: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAYAAABXAvmHAAAEEElEQVRoge2YXWgcVRTHf2c2ElMoBGnzIKJWsaj4BTFt8KvWJjs1pEWhFUVEoeKDSsUHRUTxSSIU+yB98UH0yUJFqRVCN19rU1tM3NavYrENJRQLfZFUyWrdnZnjQ7Npdnfmzp3sdAXZ39vc83H/hzv3zL0DLVq0aPFfIkmcdYK78dmLsvZKCaqekLfFZcjk0pYoocdHwG2NaLJG2Y/P7jg3xzpfjm6guyFR9hwCdsoA/8Q5JlmBe0JHlT9weAGfwwh+gnzhZPClj99t3ZMU0B86Knwi/ezTPNdRYjvKVQly1uOBHjS7yGbevzy9BZrnakqcRLix3sidQBGH4yidicQuj4Jk6ak82O0BZX2oeOG8uJxAeL5J4mfJ8NjSAbsCPO6PsHwLgLC9IVk2COcosUU2cW7psF0BwkMRlnHNsQbllkb1xVBGeU0GOVFriC1AD7ACvfzO1aSdiLSlifKOZNkbZopfgQ4eBK4JsZyUAX4hw6YG5ZkIEN4ly3tRDvFttIOjFMkiCLAG2A2sAKYAUJ4wxgu7gEMElGLnkpquGHBGNjNjDrFEcwwi7AFuuDTAcwg/At9HB/GpuDxtO8dyiF0BPUoH87wFvLlEWEAbY/hsMcWWA/sv6nIxroDmWUWJ/UhNG1WmxKVXR/gM2GacQZlEmA8ZDxKovCBZngkzmVfA4yVgJcpPCJ3A9QBkOKKnaWcWF42dPLwFJzrI83J0egt0ktWU+ICAJwHIsJWAOZTDiWQsB2GX9PN6lDn+OzDOOi5SWBQvzOMwSsDD6amM5Av6eMPkEFmAKqJj7MRnksqrAxAwLRu5CPSlJjMM4RRFdoiY90r0HhhhD8KLIZZJPUIXRR5oVKOBs3i48jgX4hyjC8jwFbr4sdoGCy1T+Jp51iNkImMvdR2PIHaLL42p+J7B41kZYNYuLAYd5VWUIaAd5TdWspa/GCLgFUNYj2Qp2AholMgV0AOsooOPUQYXBx0Kch9/66jh/KPMidsc8RBRgOboRtiHclONaVyHuR3ljsiMsnBHaBJ1Begw7cAw0FXn7TGFsC4m55fpSLOjvo22sRUJEa/8zBTHYo/PPrnU1FkQ9h1wQz2FAhtwgHsjsykz8qhd90iL+gKCiBuWMIZPD3BrZDZp3uatUFWA5ujC4a46L6FMhmMLBZiyfZ6uvHicmqfw25XynTzCr4jx+KCUGElRmxXVBSgbQr2USc3TidJryHVcBvgzRW1WVLdRh96qo5PgoXxDwIf49CCsNuRqav+vUF1AwAxwEOEUyjQBBXEpAugoO2JyDV8hjUaSXOonEDZGmM9KduGy32Ss/szpODcjIcdnZQ4hT4anUldmidXvda/MtW0Os8APCNM4TFPmNC7nRRIcmVu0aNHif8e/92siIyAYggwAAAAASUVORK5CYII=",
+    tagline: "Top up diamond via ID & member",
+    desc: "Top up diamond Free Fire via ID, plus member mingguan dan bulanan.",
+    features: [
+      "Via ID, tinggal kirim ID untuk dikirim diamond",
+      "Member mingguan & bulanan tersedia",
+    ],
+    plans: [
+      { group: "Diamond via ID", info: "Kirim ID untuk dikirim diamond.",
+        items: [
+          { d: "100 Diamond", p: 20000 },
+          { d: "200 Diamond", p: 32000 },
+          { d: "300 Diamond", p: 48000 },
+          { d: "500 Diamond", p: 70000 },
+          { d: "600 Diamond", p: 85000 },
+          { d: "800 Diamond", p: 115000 },
+          { d: "1000 Diamond", p: 140000 },
+          { d: "1200 Diamond", p: 165000 },
+          { d: "1300 Diamond", p: 175000 },
+          { d: "2000 Diamond", p: 260000 },
+          { d: "3000 Diamond", p: 385000 },
+          { d: "4000 Diamond", p: 505000 },
+        ] },
+      { group: "Member", info: "",
+        items: [
+          { d: "Member mingguan", p: 30000 },
+          { d: "Member bulanan", p: 85000 },
+        ] },
+    ],
+    notes: [
+      "Pastikan username & display name sudah benar",
+      "Minimal usia 18 tahun",
+    ],
+  },
+
+  {
+    id: "roblox", name: "Roblox (Robux)", cat: 'games', domain: "roblox.com", badge: "Best Seller",
+    logo: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIAAAACACAMAAAD04JH5AAAAJ1BMVEVHcEwzX/8zX/8zX/8yX/8zX/////8lV//P2P9UeP/t8f+nuP9+l//FdHWAAAAABXRSTlMA0Z9OF0flwMwAAAQQSURBVHicxZvrtqsgDITrBcXL+z/vAa17eWwyGRAlv7vMV2YSEOHzkaLvu65r27aJ4W7E9oDwoPC4vhdTSdm79l5WjaXtGIbugdwniq5qehOhb59OH6NVhejeSB9DGYRX/v4ebeX8IsGr+QWCl/P/ELye/0Lwmv/PcaqFvkZ+5/qaAsRoqwoQ4xDh8f6vRVN5AI4hqDYA3yGoVAJ79KwCk3Pj+ABAx9agH/yyTuUZQiX2jAWmeQgx+yUwFIVoegpgXIe/8OtUUI0AQFlgGc5RUo2OAhjn4RJRjSK+pADG6Zr/gFhvM3RMEZwtcGXwkeEGREsBeA1gp1hu+JICmH4sUE6NlpgJxtUE2CHW6MtEgIYBWOzs2WowAA5bQFBj5H3JAMhFCINvVc3H/IlehJiBmzgYAN4Cl5gZSxAAVA3oI2GoYQNkWOA6En7V1TAB8hX4gcgESCpCzCAhmABTMYBhyBmBzCIUw2cBlLHAFovkQxOgoAJrFkC5/LNYBgaAshrLCi92AgvgaQuYEhS0QFYjsldjdMxyL8YARbtADoAraAGxCE2AggrIFjAAUBEm2lPswxYAskAoqnXx/AjJRWgBgH8ZJA1rjGllGRQLGBLoDz8kDSudiRkIzQIQAClwkjQymGooRWgAgCL8X9JxU2MBDJoFsATYAj+8yDKaAhAA9GFZUj3/rCYBANACwojCos0CoC2Q93sbAHhKVEC3wKx1AewBPb84tQLLaH0YAqRawKX+3gRIK8Lk35sASNJJAgCW0ZPoAGhrSpQUTN3KaswAAEUldoGsIkQSgAcWtAAASJN0TO7bFgCQ1Au7HeTUzQPAVyJh7ynXAjqAseb82XtCU3EGAJL0iO8npP3pyAIgvQ5AvhLN309IyX3bBEh4Jdq26hOL1gRIfStGS1JUhCpAwbdiWIQaQMm3Yn01hgCe3poyAZ5/K4YARbemcH4F4PGtKQvg8a0pA6BgEQ7WRxsJ4IWtKQPgRQvIEpSzAHglQgDF8g/iRxITYErYe7IAzA+HcifEux0JYSqgL8nGuAF2m8JUAL0bjok7gUKgVyITYIe4p4ZZhAHA+no+UrtwStgWoM4PuLDonNY1vTtYUzEN4PaB4PZET2FNxSkAB0ZUgwYgLJAI4LZTKuwOtd2HI0DOidpYHIQahAW4c0QyhDPVsPvwHQD3bVVeHwlCgQBw80wtalWEAuRxPjskSxB9uByAEyYOoggjAHWmlGX4Tw3GAuSZ0hSIv3bJFGEEKH60/jt5MX14P2D/xNHyuG/DDMB2sLn60e7qh9vrH++vfsGh/hWP6pdc6l/zqX7Rqf5Vr/qX3V667annf3sMal+5FPPXv/Ra/9rvp/rF5w3h0VEw029C1L38vjMUuv7fOPP6/z+gLkyYyW9pSQAAAABJRU5ErkJggg==",
+    tagline: "Top up Robux via send & via login",
+    desc: "Top up Robux via send (kirim username) atau via login (admin login dan proses). Harga via login flat sesuai pricelist terbaru.",
+    features: [
+      "Via send: kirim username untuk dikirim Robux",
+      "Via login: admin login & proses Robux",
+      "Harga via login flat, kelipatan tanpa potongan",
+    ],
+    plans: [
+      { group: "Robux via Login 80r", info: "Harga flat, kelipatan tanpa diskon/potongan.",
+        items: [
+          { d: "80 Robux", p: 15000 },
+          { d: "160 Robux", p: 30000 },
+          { d: "240 Robux", p: 45000 },
+          { d: "320 Robux", p: 58000 },
+        ] },
+      { group: "Robux via Login 500r", info: "Harga flat, kelipatan tanpa diskon/potongan.",
+        items: [
+          { d: "500 Robux / 450 Robux + Premium", p: 70000 },
+          { d: "1000 Robux", p: 140000 },
+          { d: "1500 Robux", p: 210000 },
+          { d: "2000 Robux / 2200 Robux + Premium", p: 275000 },
+        ] },
+      { group: "Robux via Send", info: "Kirim username untuk dikirim Robux, kelipatan 100.",
+        items: [
+          { d: "100 Robux", p: 20000 },
+          { d: "200 Robux", p: 40000 },
+          { d: "300 Robux", p: 55000 },
+          { d: "400 Robux", p: 70000 },
+          { d: "500 Robux", p: 85000 },
+          { d: "1000 Robux", p: 165000 },
+        ] },
+    ],
+    notes: [
+      "Via send = kirim username. Via login = kirim username + password agar admin bisa login & proses",
+      "Pastikan username & display name sudah benar",
+      "Wajib aktifkan verifikasi 2 langkah / autentifikasi",
+      "Minimal usia 18 tahun",
+    ],
+  },
+
+  {
+    id: "steam", name: "Steam", cat: 'games', domain: "steampowered.com",
+    logo: "data:image/png;base64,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",
+    tagline: "Game Steam bundling & satuan, 100% ori",
+    desc: "Ratusan game populer Steam dalam paket bundling, atau beli satuan per game bisa request. 100% ori, bukan crack/inject.",
+    features: [
+      "Ratusan games populer, terus dikurasi & ditambah",
+      "100% ori, bukan crack/inject",
+      "Permanen, garansi seumur hidup selama admin masih hidup",
+      "Aktivasi 1x di awal, setelah itu main tanpa antri",
+    ],
+    plans: [
+      { group: "Steam Bundling", info: "Ratusan games populer, akan terus dikurasi & ditambah.",
+        items: [
+          { d: "1 Bulan", p: 110000 },
+          { d: "3 Bulan", p: 220000 },
+          { d: "6 Bulan", p: 375000 },
+          { d: "Lifetime", p: 650000 },
+        ] },
+      { group: "Steam Satuan", info: "Semua game di Steam bisa dijual, bisa request.",
+        items: [
+          { d: "Per game", p: 45000, f: "start from, bisa request game" },
+        ] },
+    ],
+    notes: [
+      "Setelah aktivasi berhasil dan akun masuk game, uang tidak dapat dikembalikan",
+      "Sebelum membeli, pastikan laptop/PC kuat dengan game yang mau dimainkan",
     ],
   },
 ];
