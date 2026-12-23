@@ -2395,6 +2395,32 @@ const APPS = [
       "Filter bibliography, quotes, matches",
     ],
   },
+
+  {
+    id: 'convert-saldo', name: 'Convert Saldo', cat: 'others', domain: '',
+    logo: "data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20128%20128%27%3E%3Cdefs%3E%3ClinearGradient%20id%3D%27g%27%20x1%3D%270%27%20y1%3D%270%27%20x2%3D%271%27%20y2%3D%271%27%3E%3Cstop%20offset%3D%270%27%20stop-color%3D%27%23059669%27%2F%3E%3Cstop%20offset%3D%271%27%20stop-color%3D%27%230ea5e9%27%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%27128%27%20height%3D%27128%27%20rx%3D%2728%27%20fill%3D%27url%28%23g%29%27%2F%3E%3Cpath%20d%3D%27M34%2048h48M70%2034l14%2014-14%2014M94%2082H46M58%2068L44%2082l14%2014%27%20fill%3D%27none%27%20stroke%3D%27%23fff%27%20stroke-width%3D%279%27%20stroke-linecap%3D%27round%27%20stroke-linejoin%3D%27round%27%2F%3E%3C%2Fsvg%3E",
+    tagline: 'Tukar saldo bank, e-wallet & internasional',
+    desc: "Jasa convert saldo Bank ke E-Wallet, Bank ke Bank, dan transaksi internasional PayPal/Visa/MasterCard ke Bank.",
+    features: [
+      'Bank ⇆ E-Wallet & Bank ⇆ Bank biaya admin Rp1.000',
+      'PayPal/Visa/MasterCard ⇆ Bank harga khusus',
+      'Nominal penukaran maks Rp300.000 atau 20 USD',
+    ],
+    plans: [
+      { group: 'Convert Saldo', info: 'Biaya admin per transaksi.',
+        items: [
+          { d: 'Bank ⇆ E-Wallet', p: 1000 },
+          { d: 'Bank ⇆ Bank', p: 1000 },
+          { d: 'PayPal/Visa/MasterCard ⇆ Bank', p: null, f: 'Harga khusus, tanya admin' },
+        ] },
+    ],
+    notes: [
+      "Nominal penukaran maks Rp300.000 atau 20 USD",
+      "Khusus transaksi internasional dengan PayPal, Visa, atau MasterCard, jual beli valas disepakati di awal sebelum transaksi",
+      "Transfer melalui QRIS toko sesuai nominal yang ingin ditukar. Setelah itu tunggu uang masuk ke dalam rekening tujuan",
+      "Untuk transaksi dalam negeri, bayar biaya admin sebagai jasa operasional setelah uang masuk ke rekening tujuan. Khusus transaksi internasional tidak dikenakan biaya tambahan",
+    ],
+  },
 ];
 
 /* Logo tambahan 30 produk KHUSUS AI (favicon resmi tiap domain, 23 Des 2026).
