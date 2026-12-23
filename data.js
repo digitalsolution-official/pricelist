@@ -24,8 +24,9 @@ const CATEGORIES = [
   { id: 'ai',        name: 'Artificial Intelligence', short: 'AI',        icon: 'ai',     desc: 'Asisten AI untuk kerja, kuliah & riset' },
   { id: 'streaming', name: 'Streaming Apps',          short: 'Streaming', icon: 'play',   desc: 'Film, series, drama, anime & musik' },
   { id: 'edu',       name: 'Edu Needs',               short: 'Edu',       icon: 'book',   desc: 'Belajar, menulis, meeting & produktivitas' },
+  { id: 'editing',   name: 'Editing',                 short: 'Editing',   icon: 'edit',   desc: 'Edit foto, video, desain & animasi' },
   { id: 'games',     name: 'Games',                   short: 'Games',     icon: 'game',   desc: 'Top up & layanan game', soon: true },
-  { id: 'others',    name: 'Others',                  short: 'Others',    icon: 'grid',   desc: 'Desain, editing foto/video & utilitas' },
+  { id: 'others',    name: 'Others',                  short: 'Others',    icon: 'grid',   desc: 'Utilitas, storage & komunitas' },
 ];
 
 const APPS = [
@@ -1426,7 +1427,7 @@ const APPS = [
      OTHERS — Desain, Editing & Utilitas
      =================================================================== */
   {
-    id: 'canva', name: 'Canva Pro', cat: 'others', domain: 'canva.com', badge: 'Best Seller',
+    id: 'canva', name: 'Canva Pro', cat: 'editing', domain: 'canva.com', badge: 'Best Seller',
     tagline: 'Desain grafis mudah & cepat',
     desc: 'Canva Pro membuka semua template, elemen, foto & font premium, plus fitur AI seperti Magic Studio, hapus background dan Magic Resize. Cocok untuk konten sosmed, presentasi, CV dan tugas.',
     features: [
@@ -1454,7 +1455,7 @@ const APPS = [
   },
 
   {
-    id: 'capcut', name: 'CapCut Pro', cat: 'others', domain: 'capcut.com', badge: 'Best Seller',
+    id: 'capcut', name: 'CapCut Pro', cat: 'editing', domain: 'capcut.com', badge: 'Best Seller',
     tagline: 'Edit video pro tanpa watermark',
     desc: 'CapCut Pro membuka semua efek, filter, transisi, template & fitur AI premium (auto caption, hapus background video, enhance kualitas) tanpa watermark. Tersedia paket Sharing, Private dan Ultra.',
     features: [
@@ -1490,7 +1491,7 @@ const APPS = [
   },
 
   {
-    id: 'adobe', name: 'Adobe', cat: 'others', domain: 'adobe.com',
+    id: 'adobe', name: 'Adobe', cat: 'editing', domain: 'adobe.com',
     tagline: 'Lightroom, Express & Creative Cloud',
     desc: 'Paket aplikasi Adobe untuk fotografer, desainer & video editor: Lightroom Mobile untuk edit foto, Adobe Express untuk desain cepat, dan Creative Cloud All Apps (Photoshop, Illustrator, Premiere Pro, After Effects, dll).',
     features: [
@@ -1519,7 +1520,7 @@ const APPS = [
   },
 
   {
-    id: 'autodesk', name: 'Autodesk', cat: 'others', domain: 'autodesk.com',
+    id: 'autodesk', name: 'Autodesk', cat: 'editing', domain: 'autodesk.com',
     tagline: 'AutoCAD, 3ds Max, Revit & lainnya',
     desc: 'Lisensi Autodesk untuk software desain & engineering seperti AutoCAD, 3ds Max, Maya, Revit dan Fusion. Cocok untuk mahasiswa teknik, arsitek & desainer 3D.',
     features: [
@@ -1540,7 +1541,7 @@ const APPS = [
   },
 
   {
-    id: 'alight', name: 'Alight Motion', cat: 'others', domain: 'alightmotion.com',
+    id: 'alight', name: 'Alight Motion', cat: 'editing', domain: 'alightmotion.com',
     tagline: 'Motion graphic & edit video di HP',
     desc: 'Alight Motion Premium untuk membuat motion graphic, animasi & edit video di HP tanpa watermark, dengan semua efek dan export kualitas tinggi.',
     features: [
@@ -1566,7 +1567,7 @@ const APPS = [
   },
 
   {
-    id: 'beautyplus', name: 'BeautyPlus Pro', cat: 'others', domain: 'beautyplus.com',
+    id: 'beautyplus', name: 'BeautyPlus Pro', cat: 'editing', domain: 'beautyplus.com',
     tagline: 'Edit foto & selfie dengan AI',
     desc: 'BeautyPlus Pro untuk edit selfie & foto dengan filter premium, retouch wajah otomatis dan fitur AI tanpa watermark.',
     features: [
@@ -1592,7 +1593,7 @@ const APPS = [
   },
 
   {
-    id: 'dazzcam', name: 'Dazz Cam', cat: 'others', domain: 'dazzcam.com',
+    id: 'dazzcam', name: 'Dazz Cam', cat: 'editing', domain: 'dazzcam.com',
     tagline: 'Kamera retro & film aesthetic',
     desc: 'Dazz Cam adalah aplikasi kamera bergaya retro/film analog dengan banyak preset kamera vintage untuk foto & video aesthetic.',
     features: [
@@ -1614,7 +1615,7 @@ const APPS = [
   },
 
   {
-    id: 'ibispaint', name: 'ibisPaint', cat: 'others', domain: 'ibispaint.com',
+    id: 'ibispaint', name: 'ibisPaint', cat: 'editing', domain: 'ibispaint.com',
     tagline: 'Aplikasi menggambar digital',
     desc: 'ibisPaint Prime untuk menggambar digital tanpa iklan dengan akses penuh ke semua kuas, materi dan fitur lengkap.',
     features: [
@@ -1637,7 +1638,7 @@ const APPS = [
   },
 
   {
-    id: 'procreate', name: 'Procreate', cat: 'others', domain: 'procreate.com',
+    id: 'procreate', name: 'Procreate', cat: 'editing', domain: 'procreate.com',
     tagline: 'Ilustrasi & animasi di iPad/iPhone',
     desc: 'Procreate adalah aplikasi ilustrasi profesional untuk Apple. Pilih salah satu: Procreate Pocket (iPhone), Procreate (iPad, untuk menggambar), atau Procreate Dreams (iPad, untuk animasi).',
     features: [
@@ -1658,7 +1659,7 @@ const APPS = [
   },
 
   {
-    id: 'picsart', name: 'Picsart', cat: 'others', domain: 'picsart.com',
+    id: 'picsart', name: 'Picsart', cat: 'editing', domain: 'picsart.com',
     tagline: 'Edit foto & desain dengan AI',
     desc: 'Picsart Gold/Pro untuk edit foto & desain dengan AI canggih, penyimpanan cloud besar, dan konten premium tanpa batas.',
     features: [
@@ -1681,7 +1682,7 @@ const APPS = [
   },
 
   {
-    id: 'meitu', name: 'Meitu', cat: 'others', domain: 'meitu.com',
+    id: 'meitu', name: 'Meitu', cat: 'editing', domain: 'meitu.com',
     tagline: 'Edit foto & retouch wajah',
     desc: 'Meitu VIP untuk edit foto & retouch wajah dengan filter, efek AI dan tools kecantikan premium. Tersedia VIP dan VIP+.',
     features: [
@@ -1710,7 +1711,7 @@ const APPS = [
   },
 
   {
-    id: 'wink', name: 'Wink', cat: 'others', domain: 'wink.ai',
+    id: 'wink', name: 'Wink', cat: 'editing', domain: 'wink.ai',
     tagline: 'Retouch & enhance video',
     desc: 'Wink (by Meitu) untuk retouch & meningkatkan kualitas video: perjelas video blur, retouch wajah di video, dan efek AI. Tersedia VIP dan VIP+.',
     features: [
@@ -1734,7 +1735,7 @@ const APPS = [
   },
 
   {
-    id: 'remini', name: 'Remini Pro', cat: 'others', domain: 'remini.ai',
+    id: 'remini', name: 'Remini Pro', cat: 'editing', domain: 'remini.ai',
     tagline: 'Perjelas foto blur dengan AI',
     desc: 'Remini Pro menggunakan AI untuk memperjelas foto blur/lama, meningkatkan resolusi, dan membuat foto AI. Tanpa iklan dan tanpa watermark.',
     features: [
