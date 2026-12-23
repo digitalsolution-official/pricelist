@@ -118,7 +118,7 @@ const APPS = [
         items: [
           { d: '1 Hari',   p: 50000 },
           { d: '3 Hari',   p: 65000 },
-          { d: '7 Hari',   p: 85000 },
+          { d: '7 Hari',   p: 100000 },
           { d: '1 Bulan',  p: 205000 },
         ] },
       { group: 'Claude Pro — Private', info: 'Akun untuk kamu sendiri, bebas semua fitur kecuali usage credit.',
