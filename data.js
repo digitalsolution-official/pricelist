@@ -2421,6 +2421,25 @@ const APPS = [
       "Untuk transaksi dalam negeri, bayar biaya admin sebagai jasa operasional setelah uang masuk ke rekening tujuan. Khusus transaksi internasional tidak dikenakan biaya tambahan",
     ],
   },
+
+  {
+    id: 'getcontact', name: 'Getcontact', cat: 'others', domain: 'getcontact.com',
+    logo: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIAAAACACAMAAAD04JH5AAAAFVBMVEVHcEwAe/8Ae/8Ae/8Ae/8Ae/8Aev9eb+dBAAAABnRSTlMApEDUcxoD5ShZAAACjklEQVR4nO1aW5LjMAiMnvc/8u54Esd2GoQwIlVT9LciWtBggfJ4BAKBQCAQCAQCATvk0ntdsnP7v3MZbp37hmxvv/7u3Bu/rDyXJWv7qb/AH64L182iduHO5b3O0glH+3wU8mFdGYRLjnSy3wu3Nh98YBWGi/1RmlXxSiHq1f7oZK2YMsif9vkgPE4+uy3FBuyPt812DAokMJTXIQz3ooACsGGC+S0GhAMknpUWTxakA4YfhccxffQViXSASFxvBlr7OAXkx9oZjPJ2uAGCRFtpZjEAEwFhgu8MdELk7Avdup9BY5/JAfGWu4w0FZGVgFRY+ykUQeAJSI/0koEiEz4uAieIT/T6wXwmsATkB9qDME2AzULFQaZdwBGYKe97JswSYEIwJ2mtC2gCsyn1/NlsLSAJTKd01XmAqAOahqOoNIBLserT2pKGOL4OmDVcAqA8NG+8OSAVLpg90EAi8IwAvJH4EgAxcA0BioGrCGEMfAmAYrhmCkgB1SJXAkiG33fB1zNR2+npgFzgm4roVuBbjQABXxnAe4knAfhV9hUicoErAxgEVwbwgs4mY67VNFVgl0YzeBJOdsmCL8hEFA6L7ShM9AjnpWafLtwmAQZXqmZ1m+gUr1L7dJXZ2xExLjj7GIrFKh8IBmm8xkgI5Oj4vT81VDESAj28rlucMz3UMaqbzOy0FHam5cBghO8zMFLiDQY2BG4wsCoHagZmRZl9SmJg11I1PuPWExjMsSkY2h+9JUAYdzP8cwqAeVM9KcUV3dxMGNYMFeRhWDXUkObjwqGKqCyu7ebHcVg9TWi8GF3GKbQXitcwBV8H3cz/oNXrf86q7zxvI5FrSiWlZNycBwKBQCAQCAQCfx7/ABXFQEcObGHXAAAAAElFTkSuQmCC",
+    tagline: 'Cek nama kontak dari nomor telepon',
+    desc: "Jasa cek Getcontact untuk melihat nama/tag kontak dari nomor telepon. Bisa sekali cek atau paket 1 bulan.",
+    features: [
+      'Cek nama/tag kontak dari nomor telepon',
+      'Pilihan sekali cek atau paket 1 bulan',
+    ],
+    plans: [
+      { group: 'Getcontact', info: 'Kirim nomor yang ingin dicek ke admin.',
+        items: [
+          { d: 'Sekali cek', p: 1000 },
+          { d: '1 Bulan', p: 15000 },
+        ] },
+    ],
+    notes: [],
+  },
 ];
 
 /* Logo tambahan 30 produk KHUSUS AI (favicon resmi tiap domain, 23 Des 2026).
