@@ -2440,6 +2440,375 @@ const APPS = [
     ],
     notes: [],
   },
+
+  /* AI tambahan (katalog heavenprem, 23 Des 2026) */
+  {
+    id: "bolt", name: "Bolt.new AI", cat: 'ai', domain: "bolt.new",
+    logo: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIAAAACACAMAAAD04JH5AAAAZlBMVEUAAAD////V1dUqKir5+fn8/Pzz8/Ph4eEMDAzr6+uRkZHm5uYvLy/S0tK+vr5wcHAkJCScnJw8PDxnZ2d4eHiioqLHx8dERES4uLipqakXFxewsLBbW1tSUlLb29t+fn6IiIgdHR3ikiAJAAADlUlEQVR4nO1aa7OqMAxE5f1Q3qLy/P9/8iCe60HZAtoY5850v+I0a5smm6SapqCgoKCgoKDwn8EOdwA2H4Eq305R+3wEmg0Cn30tQ/ZzRgI5IpDx2bcNRODAR+CI7DsVHwHog8GOj8AeESj47GsWIhDx2a9MYF9ndIFUBwTMMx+BEzqBLZ/9MwxDjC7gQx9M+AiUyL7BmApbRKDu+AgUiMCFzz4OQy6f/R1KhTpjKkzQBliMPgjVUHD/7JeNG0VuWoYfsm/DMHS6favc2vg9IUO3svITGTqGPlhePx32z0mijuiPpkSpcHMtCSKUo6yUmgAMQ05PzEMfeuxjWgIXaERLHIH9fhNoGUAXaBq0/ff9ORLat5EFA27LZ/YAKvINrBNG2NMRgGFoGXSRGoahZZBVzqHosi2BSrElMAytgEckWGAYWgUizbhw32ZA0z3o3vTBHiYJgfhdF+g1E8kZQEW+EiSq0ZUgQFK+B6LVnTxrG/cUzBxRTnERBevrWXVrUnYl7F0M2BIEwyNOOsE42TWiTaBIiTgMFY8t2lSQGj0CVQCLsuC5RRxhAqZ8C+UMfXCSZsL6UwSwIp+uCzsoFH3EA1x4+jus3AmUIQxD1vR3PlTIBLcA3vHT9HdnqFoC+WIR7mw7/Z0NCeTSA5UOLWuW0x9i3SavjKEPIrWJdZt8NhQUZVO0H+qhwPiC1C4MmKZ0LorRyRrABWJ4Cz1Z+/hkdZDkcS6Q1yNwXdCijnGhDLbqRcCTnYYh3MremNLtIpzjJvHVFkgi+RMQqCHnsQd0FNg3GmkCOBX2bliMspwratR48oIQJ/kBWzctq6pML2JNTFAcCxX5AMdxZosm+YFSONeFWgRBMz+RIUAx1ZUpypBoeRniimcZHsHbDn8rQYCiXQyntStBMk4ShaEVoOnQCcqtFTBo2rS42loBk6hH+nYUkE9CA2K0trPcMiOb5sHGQICr5TFFsom24NGIP78HFE2ZG2zog9dKY6ZzahJOcyuoMwaZmYokSC6vQv/QwFLn92NkTb96Be28EIUh577DflM81CxO0RJP6oDS1aMHmR0eD9Elr4P8EiVH+qFx+NwbMk/Ef3EBz4p8z/hmacDDiwGdehS7AmMfzBmf69xxV0NG/Q3zWvcv1mzbb5jvffAmx0z3U48yljAoco/xrdgzrgkno5zAv4gu0C/8N28EP/uK6//BZnyzrqCgoKCgoKDwPfwAPMsrIHljTMsAAAAASUVORK5CYII=",
+    tagline: "Bikin website & aplikasi dari prompt",
+    desc: "Bolt.new adalah AI builder dari StackBlitz yang mengubah prompt teks menjadi website, web app, sampai aplikasi mobile yang benar-benar jalan, langsung di browser. Kamu cukup menjelaskan aplikasi yang diinginkan, lalu Bolt menulis kode, menyiapkan tampilan dan backend, dan menayangkannya — cocok untuk membuat MVP, landing page, dashboard, atau prototipe produk tanpa harus coding dari nol. Revisi tinggal chat: minta ubah warna, tambah fitur login, sambungkan database, dan sebagainya.",
+    features: [
+      "Website, web app & aplikasi mobile dari prompt teks",
+      "Kode, tampilan, dan backend dibuatkan otomatis",
+      "Bisa pakai domain sendiri",
+      "Revisi lewat chat, tanpa setup lokal",
+    ],
+    plans: [
+      { group: "Bolt.new AI", info: 'Harga dan durasi tanya admin.',
+        items: [
+          { d: 'Paket Premium', p: null, f: 'Tanya admin' },
+        ] },
+    ],
+    notes: [
+      "Cocok untuk founder, marketer, freelancer, dan developer yang butuh MVP/prototipe cepat",
+      'Harga dan ketersediaan tanya admin',
+    ],
+  },
+
+  {
+    id: "easemate", name: "EaseMate AI", cat: 'ai', domain: "easemate.ai",
+    logo: "data:image/png;base64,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",
+    tagline: "Satu platform, banyak model AI populer",
+    desc: "EaseMate AI adalah platform multi-model yang mengumpulkan berbagai model AI populer dalam satu akun, sehingga kamu tidak perlu berlangganan banyak layanan terpisah. Dari satu dashboard kamu bisa chat, menulis, membuat konten, dan mencoba model yang berbeda-beda untuk tugas yang berbeda, dengan sistem kredit yang fleksibel mengikuti pemakaian.",
+    features: [
+      "Akses banyak model AI populer dalam satu akun",
+      "Chat, penulisan, dan pembuatan konten",
+      "Sistem kredit fleksibel sesuai pemakaian",
+      "Tidak perlu langganan banyak layanan terpisah",
+    ],
+    plans: [
+      { group: "EaseMate AI", info: 'Harga dan durasi tanya admin.',
+        items: [
+          { d: 'Paket Premium', p: null, f: 'Tanya admin' },
+        ] },
+    ],
+    notes: [
+      "Cocok untuk pengguna yang ingin mencoba banyak model AI tanpa banyak langganan",
+      'Harga dan ketersediaan tanya admin',
+    ],
+  },
+
+  {
+    id: "flowith", name: "Flowith AI", cat: 'ai', domain: "flowith.io",
+    logo: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAYAAABXAvmHAAAFoElEQVRogdWay28TVxTGf3cmNphEaY1lxVbNQzERxAKV8lwBgqhECLVddJcSAZtKSEVC/AH8A7DkD0BtVcSCBYoAgYlwiKxEYIN4CBZBCHAedgDxMontmfHpwiRtmLFxTIKTbznneOb77j33m3N9RwGIiAv4DvgJ+AXYDjSxcGABo8AV4G/gLvBOKVVUH8lvB34HOoFvABeg1YlsOVhADnhOScRfwDAislJE/hSR9yJSlIWPoogMi8gfItKoAXuAH4FGQNVtfKuHAgLAb0BYA7oAL4uD/BR0oA34QQO2Uqr5xYalwOYG4Nt6M6kRCmhaaE4zayx6AQ21/lBEMAwD0zRtMV3XcblcaJqGaZrkcjlExJbndrtxu90oVbt/1CTAMAyePHlCPB5nfHx8RkzTNLxeL1u3biUcDtPX10cymSSXy9ny2tra6OzsJBgMfj0BIsKzZ884efIk58+fd5wBj8fD/v376erq4sSJEwwNDVEsFm15fr8fgO7ubnRdr4F+DQLy+TyxWIyLFy/y5s0bx5yJiQnu3LnD+vXrGR4eJpvNOualUimGhoYwDKNmAbNexKlUiitXrvDq1auKeZZlOda9U55lWbOlMY1ZCTAMg/7+fm7duoVhGDU/dC5RtQAR4enTp1y6dInR0dH55DQrVC1gcnKS69evMzAwsGBGH6oU8P/RT6fT881pVqjKhXK5HPF4nJs3bzraIYBSioaGBjRNw+12s2bNGpqbm+eUrBOqEjAyMlLWeZRSeDweQqEQGzZsIBAIEAwG2bFjB+/fv59zwp/iswJM06Svr49EImGrfaUUwWCQffv20d3dTTgcxuPxsHTpUnRd58aNG/NGfAoVBUy9dXt6ehgbG5vh60opQqEQR48e5fDhwyxfvhxN+29Jfa2FXlFALpcjGo2SSCQoFAozYj6fj0OHDnHgwAF8Pt8XNWRfgrIuNOU8ly9fJpPJzIjpus6mTZs4ePAggUCgbuShgoB8Pk9/fz+JRMLWsPl8Pjo7O1m9enVdyUMFASMjI1y9epWXL1/aYs3Nzaxbt25GzdcLjgxM0yQWi5XteTweD4FAYN7JVQPbIhYRUqkUFy5cIJPJOHaUuq7jdrvnnIyIICLTnWxDQwNKqYplahNgWRa9vb0kk0mb88wnisUi6XSaZDLJ8+fPMU2TVatWsXHjRlasWFF2vzBDgIiQTqe5du0a4+PjVfXzcwER4dGjR5w+fZpoNDr9bL/fz+7duzl+/DiRSMRxJmwzkMlkpkfga+H169ecOXOGs2fP8vbt2+nr2WyWFy9eYBgGp06dwu/320TYFrFpmmUbtvmAiHD//n2i0Sjv3r2zxT98+EAsFiMajTryqrsPiggPHz4sW7JTZV2uE667APj8/nnKmZxQdwFKKcLhMF6vt6xder1e2tvbHeM2Abquf/YNO7V5qSbnc62Gruts3ryZPXv2sGzZMlvc4/Gwc+dO9u7d62ilNhYtLS20trby4MEDx2lzuVy0t7dXHDEo/fO2cuVK1q5dSy6Xs7maUopAIEAkEiEUCnHkyBEKhQI9PT1ks1lEhKamJnbt2sWxY8cIh8OOz1PySfEZhsHt27fp7e113FE1NjbS0dHBli1bcLkqHysUCgUGBgaIx+O2e+m6TiQSoaOjg5aWFizLYnh4mMHBQR4/fkyhUKC1tZVt27bR1tbmNOMTwDmbACi9FScnJ51XvaZN77iqQaV7LVmyxNaSmKZJPp9HRHC73bhcrnIzXV7AIsEEcK7uLvSl0Cidvy5WWBowxuIUYQFjGnCd0gn4YoIAr4BBDTgLpD5eXCzIA/3APQ0YpPTdwSjw9Xro2iCUyN8F/gHSSkQ0Sl+q/Az8CmwAPCy8k/si8AaIA2eAG0qpCQUgIooS6VZgC/A9pa9WFgosSmZzE7gHjCqlTIB/AfJlKK6ePPvBAAAAAElFTkSuQmCC",
+    tagline: "Workspace kanvas AI multi-model",
+    desc: "Flowith adalah workspace AI berbasis kanvas tak terbatas: percakapan, hasil generate, referensi, dan cabang ide tersusun visual dalam satu ruang, bukan satu utas chat lurus. Kamu bisa mengirim satu prompt ke beberapa model sekaligus untuk membandingkan hasil, bercabang ke arah lain, lalu menggabungkan yang terbaik — enak untuk riset, perencanaan, dan produksi konten multi-langkah. Dilengkapi agent yang bisa mengerjakan tugas panjang dan sistem pengetahuan untuk menyimpan konteks proyek.",
+    features: [
+      "Kanvas visual: prompt, hasil, dan referensi tersusun rapi",
+      "Satu prompt ke banyak model, bandingkan hasilnya",
+      "Agent untuk tugas riset & kreasi multi-langkah",
+      "Cocok untuk proyek yang butuh konteks panjang",
+    ],
+    plans: [
+      { group: "Flowith AI", info: 'Harga dan durasi tanya admin.',
+        items: [
+          { d: 'Paket Premium', p: null, f: 'Tanya admin' },
+        ] },
+    ],
+    notes: [
+      "Cocok untuk peneliti, kreator, dan tim yang mengerjakan proyek kompleks",
+      'Harga dan ketersediaan tanya admin',
+    ],
+  },
+
+  {
+    id: "gamma", name: "Gamma AI", cat: 'ai', domain: "gamma.app",
+    logo: "data:image/jpeg;base64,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",
+    tagline: "Presentasi, dokumen & website dari prompt",
+    desc: "Gamma mengubah prompt atau teks mentah menjadi presentasi, dokumen, dan website yang sudah terdesain rapi dalam hitungan menit. Kamu tinggal memberi topik atau menempel materi, Gamma menyusun struktur, menulis isi, memilih layout dan gambar, lalu kamu poles seperlunya. Hasilnya bisa dipresentasikan langsung, dibagikan lewat link, atau diekspor — jauh lebih cepat daripada menyusun slide manual dari kosong.",
+    features: [
+      "Presentasi, dokumen, dan website dari prompt/teks",
+      "Layout, isi, dan gambar disusun otomatis",
+      "Edit bebas setelah jadi, bagikan via link",
+      "Hemat waktu bikin materi presentasi",
+    ],
+    plans: [
+      { group: "Gamma AI", info: 'Harga dan durasi tanya admin.',
+        items: [
+          { d: 'Paket Premium', p: null, f: 'Tanya admin' },
+        ] },
+    ],
+    notes: [
+      "Cocok untuk mahasiswa, guru, marketer, dan profesional yang sering presentasi",
+      'Harga dan ketersediaan tanya admin',
+    ],
+  },
+
+  {
+    id: "kapwing", name: "Kapwing AI", cat: 'ai', domain: "kapwing.com",
+    logo: "data:image/jpeg;base64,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",
+    tagline: "Editor video online dengan AI",
+    desc: "Kapwing adalah editor video online yang diperkuat AI untuk kebutuhan konten media sosial. Fitur AI-nya membantu membuat subtitle otomatis, memotong dan mengubah format video untuk berbagai platform, membersihkan audio, dan mempercepat repurposing satu video panjang menjadi banyak potongan pendek. Semua berjalan di browser tanpa instal aplikasi berat.",
+    features: [
+      "Subtitle/caption otomatis dengan AI",
+      "Ubah format video untuk TikTok, Reels, Shorts, dll",
+      "Repurposing video panjang jadi klip pendek",
+      "Edit langsung di browser, tanpa instal",
+    ],
+    plans: [
+      { group: "Kapwing AI", info: 'Harga dan durasi tanya admin.',
+        items: [
+          { d: 'Paket Premium', p: null, f: 'Tanya admin' },
+        ] },
+    ],
+    notes: [
+      "Cocok untuk kreator konten, admin sosmed, dan tim marketing",
+      'Harga dan ketersediaan tanya admin',
+    ],
+  },
+
+  {
+    id: "morphic", name: "Morphic AI", cat: 'ai', domain: "morphic.com",
+    logo: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIAAAACACAMAAAD04JH5AAAAP1BMVEVHcEwAAAD////g4OAAAAAAAAAAAAAAAAAAAAAAAACvr6+ZmZkcHBzx8fE8PDxvb298fHzLy8tWVlYqKir6+vrZ4CxUAAAACnRSTlMA////QiFgv4DccWG9vAAAAqZJREFUeJzt29tygyAQAFARrYqCcvn/b602sQFyAXVhOx32MQ/Zw30G3Kqyom36biBJY+j6pq1eR9t3aZPvsRpepk/cdjuG/qkXmkyt/yV4nfCVsfl3wZedv8+dfoveaj9GfkJ++6DJ3v+32OdBm3n+PaJr8SbALXrMAdhiaHE74KcL8GbAFussaDDzE9LgjsA2BqgjsI5BhbgGbgDc/IQUQAEUwL8AaCEEHmBSI6OUjkgAvcj6FgsKQEhzz1+zCQGgaF1jAuz8KAA7PwaA1bgAxZEBbgfkBwiKDJgNMmCpkQFjfoBYjx057udeCDCJmTG2aDCAYpRvwy6nGICeJd2WqWFAgGncJ71REQDF7puEoTAAJR+Z5jBgeSxRGIC213wYMFp7JAhAyPoIYLb3aAjA5G66IYC7RUIAZvfUCQFcLgDA64AQQLhbNADAO3ZDAO93AICf6TNAS/fn6wB/BAIA/5S+DhBekwIAb8ZCALwm/XXAUgAFUAAFUAAFUAAFUAAFUADJAQYZYPjnOyIfIKEBtdSHANdvyZ7uhMkRAJ+hAXx/nIoDyOB73lHAfk8ZBzDht7SDgP2aMhIggze1RwGP98kYAFXv/vUswL6NDAN4zGPmIQCzejQMiMp/AGCo84ehGxIjI/o/BjCN9/Sju6I+X1JxGX4piAQQzaiUbPEX9Lt7wlmuwVRkergnG4P9ZmTOfkAABghu+okBMXtOUsDZKQAGODsCUICIUycp4PQMgAKcHgAYQNypkw5AL7Qf4PnesPOfcV0CaMY5p/LpkMoGIFrNKv7QSwAAigIogALAByB/3j/gFzigl3igF7mgl/mgFzpVLWapV/MXit3wy/3QCx7xSz7xi17xy37zFz53T9Xf2KXfWyfkK35/W3+fvvy/88v/vwGbgGSmdajWBAAAAABJRU5ErkJggg==",
+    tagline: "Studio visual AI, karakter tetap konsisten",
+    desc: "Morphic adalah studio visual AI untuk membuat gambar dan video dalam satu workspace produksi. Keunggulannya menjaga konsistensi karakter, gaya, dan aset dari satu adegan ke adegan berikutnya, sehingga cocok untuk storyboard, iklan, dan seri konten yang tokohnya harus sama terus. Generate, edit, dan susun hasil akhir dilakukan di tempat yang sama tanpa bolak-balik ekspor.",
+    features: [
+      "Generate gambar & video AI dalam satu workspace",
+      "Karakter/aset konsisten antar adegan",
+      "Cocok untuk storyboard, iklan, seri konten",
+      "Akses berbagai model visual populer",
+    ],
+    plans: [
+      { group: "Morphic AI", info: 'Harga dan durasi tanya admin.',
+        items: [
+          { d: 'Paket Premium', p: null, f: 'Tanya admin' },
+        ] },
+    ],
+    notes: [
+      "Cocok untuk kreator video, agensi, dan brand yang butuh visual konsisten",
+      'Harga dan ketersediaan tanya admin',
+    ],
+  },
+
+  {
+    id: "oneover", name: "OneOver AI", cat: 'ai', domain: "oneover.com",
+    logo: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIAAAACACAMAAAD04JH5AAAAY1BMVEUcHBz///8AAAAXFxcUFBT7+/saGhoODg4JCQn4+PjW1tavr69GRkbu7u7g4OCRkZHBwcG5ubmlpaUmJiYtLS07OzsyMjKHh4dNTU3Jycl2dnbo6OhSUlJubm5iYmKfn59/f391sIm5AAADeUlEQVR4nO2Z6XLjIAyAXYEN+L7jM+77P+WSAI638ZFNcWZ2Rt+vJs5YQjeq4yAIgiAIgiAIgiAIgiDIf4tHOQCjlAIAJR+XLmWH33naStLg0hCAT+pAoR6zyP2acaO0q4B+SLwH4RR/PdHnw2eswHkSPYu/EeUOnCXVY8AJ4cAIdP26+LsKl5OMADBMt4DLRza52/IlgcPsi6fke/a5WJ6399MgyPx+6ZK44rbl8ypbOapIk0Za5gYJk+yhQ9xY1oBVKyHvBgMF6qlfECqLwjTbJq6seoGWz0En2vpn0lNwMqNCXNisCDx4Pr9frJyRss5okFk0AR911Is4CHwjIVnNdwjj3edvAa0268hkuF19/WldADcaCGtOIExnXAgy4jxeaAnhupF5qG0U2DIBv6oXXsB8Frs2hlE9F1dLYQDJ/X19aCpsoZyQbZ3QxGxgqRhArsJ+dimk9y/aLQUIVyVJhHaiACalwOMLFZTppo+1zWan/VaBi4rBRp/Hq+ODICOVKly+HQVYo86T69eZ83XbrwcVBW5ppTF7oOqQGG+1l0Kj06ze9jBXBdEd7eSBjkJp9KEuBzMMbIeA9EEZ/WW0X0IH02iF789/7p4O4kMl/wWuvb5kP8lBjQ+treEMnsYRf3/wM6lbWFLAc9If8nci8K6AsplfWlJAZsL3YugT09Hga10B+crGNPo+uB7Glm0X3N+pvBA3JT8u8boSWQvCxTv7l64doBpmanM4Ni3hlRZHit5mIVLQRpXAV2Y9pmeSzqYFCFF58Mq4q4u3W1m9JeoofMEHpmFvzK1vK9CpNJyOk1CFi83J/IYZM4RzYAIP1A/dxvK+xLTloyjQVcjq5eiOacvuzizkPMb2/Yb9FsYEItxJL1brm6ytYWABcXRHirc1YLW+un3ZvaErTHhLDTaOx2f5x8nylgbmoi5GvlJkPLiaTULqnSFfFnnTlEXAfrYlDyA3l/eoOmlluVjWREkFDzMQBvVlXqREw2nbQt481kV90JWgKcb88SC6Wl+TLTRYLqxEFGdTkkyBHy2Wd9FwonzphWJtZbcgrU6zv4KyROzIz73zV+ZQBBsqiNOPr6BwXVPBzUY4of6twnh48cVya+3GScM+Jf4GBajHPG19SZvmXQUf+3/JjKw+4BVlWRAOa6UZQRAEQRAEQRAEQRAEQf4X/gD2dCPnKgpkhAAAAABJRU5ErkJggg==",
+    tagline: "Semua model AI dalam satu akun & saldo",
+    desc: "OneOver mengumpulkan model AI dari berbagai lab besar — chat seperti GPT, Claude, Gemini, Grok, plus model gambar, video, suara, dan musik — dalam satu akun dengan satu saldo kredit. Jadi kamu tidak perlu lima langganan terpisah: satu login, satu tagihan, dan kredit yang sama bisa dipakai untuk chat, generate gambar, membuat klip video, voiceover, sampai musik.",
+    features: [
+      "Chat GPT, Claude, Gemini, Grok, dll dalam satu tempat",
+      "Generate gambar, video, suara, dan musik",
+      "Satu saldo kredit untuk semua model",
+      "Satu akun, satu tagihan",
+    ],
+    plans: [
+      { group: "OneOver AI", info: 'Harga dan durasi tanya admin.',
+        items: [
+          { d: 'Paket Premium', p: null, f: 'Tanya admin' },
+        ] },
+    ],
+    notes: [
+      "Cocok untuk pengguna yang memakai banyak model AI sekaligus",
+      'Harga dan ketersediaan tanya admin',
+    ],
+  },
+
+  {
+    id: "pixverse", name: "PixVerse AI", cat: 'ai', domain: "pixverse.ai",
+    logo: "data:image/png;base64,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",
+    tagline: "Generator video AI text & image to video",
+    desc: "PixVerse adalah platform generator video AI untuk mengubah teks atau gambar menjadi klip video bergerak. Dilengkapi model video buatannya sendiri, kontrol gerakan kamera dan subjek, serta template efek siap pakai yang lagi tren — cocok untuk konten TikTok/Reels, animasi foto, sampai kebutuhan iklan pendek. Hasilnya bisa dibuat dari prompt sederhana maupun gambar referensi.",
+    features: [
+      "Text-to-video dan image-to-video",
+      "Kontrol gerakan (motion control) subjek & kamera",
+      "Template efek siap pakai",
+      "Cocok untuk konten sosmed & iklan pendek",
+    ],
+    plans: [
+      { group: "PixVerse AI", info: 'Harga dan durasi tanya admin.',
+        items: [
+          { d: 'Paket Premium', p: null, f: 'Tanya admin' },
+        ] },
+    ],
+    notes: [
+      "Cocok untuk kreator video pendek, marketer, dan penjual online",
+      'Harga dan ketersediaan tanya admin',
+    ],
+  },
+
+  {
+    id: "spikes", name: "Spikes AI", cat: 'ai', domain: "spikes.studio",
+    logo: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIAAAACACAMAAAD04JH5AAAAElBMVEVHcEyfl/+cl/6el/6plv6FmP4zT9amAAAABHRSTlMAir5Hzc+vyQAAAfpJREFUeJzt29uOwzAIBND69v+/vFtFm21jbJMYZl7gufIcxZVALXm9ouBVci7M+PquTMvP9ajEiU/1LHI8A1BqZQJKrlTANR4MSF08FFCEeCBAjscB+suHAqTLBwIm8RDANB8AmOcDAPN8f8DiAfgDFvkegO9RCw64jlpoQDdqYQHCqIUEiKMWDjAYtVCA4agFAoxHLQhgNmoBAPNRyx2wGrW8ActRyxegGLU8AapRyxGgG7X8AMpRyw+gPNgNoB213ADagw0Bz0YtM0Bp77o/alkBcjvq9qhlA/iL/y0GILXGBJTWmICSGxVwjQcDUhcPBRQhHgiQ43GA/vKhgGE8BiB995CAaT4AMM8HAOb5/oDFA/AHLPIDEIAABCAAAQhAAAIQgADQAf4/0ykfAAuQyICP/UMK4HP7kAD4Xr+EA67bn2hAt/+KBQjrt0iAuPmKAwxWf1GA4fIzCDDevYYAZmvPi3Ofr/EsL1938O0ndVZSxa8Ovt+0/isvLl9zcFJ+TgQo9/6V+Yz/jpPyc06Ap03LCvC4adkANpqWBWCrae0DNpvWLmC7aW0C9pvWFsCiaW0A5md4PYBzjceqad2vY4/OrGk9KNum5VbkeH3TQgNwbxqS4/VNCwdAv2R5jYe/Zsq7fAFAecGUHK9vWn6lbFqORX7DOkpbP7OTeSp8lVKgAAAAAElFTkSuQmCC",
+    tagline: "Potong video panjang jadi klip viral",
+    desc: "Spikes AI membantu memotong video panjang — podcast, webinar, live streaming, gameplay — menjadi klip-klip pendek siap unggah. AI-nya memilih momen paling menarik, menambahkan caption animasi yang enak dibaca, dan memberi penilaian potensi viral tiap klip, sehingga kamu tidak perlu menonton ulang berjam-jam untuk mencari bagian terbaik.",
+    features: [
+      "Klip otomatis dari video panjang",
+      "Caption animasi siap unggah",
+      "Skor potensi viral tiap klip",
+      "Hemat waktu editing konten pendek",
+    ],
+    plans: [
+      { group: "Spikes AI", info: 'Harga dan durasi tanya admin.',
+        items: [
+          { d: 'Paket Premium', p: null, f: 'Tanya admin' },
+        ] },
+    ],
+    notes: [
+      "Cocok untuk podcaster, streamer, dan kreator klip",
+      'Harga dan ketersediaan tanya admin',
+    ],
+  },
+
+  {
+    id: "videotto", name: "Videotto AI", cat: 'ai', domain: "videotto.com",
+    logo: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIAAAACACAMAAAD04JH5AAAAZlBMVEUKCgr///8AAAD6+vp8fHw4ODjm5ub19fUFBQXp6emIiIi9vb0iIiJYWFjx8fFpaWnFxcXQ0NCwsLARERHW1tYzMzPg4OBjY2NycnKPj489PT23t7cnJyeenp6VlZVMTEwbGxtFRUUKcCrjAAACzElEQVR4nO2Y2ZKqMBCGoRMhLGFfFQTf/yVPgqJY2hwk48XU9Fc1U8ME6T+9pcWyCIIgCIIgCIIgCIIgCIIgiN8E7ED8pP3u8Dkh/Jx9mXrOp3in8eEDQ2/kib0Dp7ub1RExsA8ywoywBF2yT7NNAXGRlAYKwEeN9JChazHM28+YHV1MBKSYjeoAeHSuZQBW46mLIN+fBhCiNjIoC2wt1VsWUAZMX51NHMAxG+4Ag4cttqC9z53rnfIrEUgAYoaJUyZhCG5XlUFbghLdpATcO2kI4N8/mX2lBgJhQYstRrxeeM4kAuKEOblWTu4xAapHLG41aMtQOpgDdJbhbWBJYhIBiTnA2i6g/YYAXz90LQQPotpEQFe9237Fp2dCjQVoSTGanIYvVeAWQR/PWQXHHu2Fd0yKUHfTxnMVkVck2ZnXQxlai3EHILzwk+NiDUljEoGrjbIMc3TWEvp/neT/O5a2mdo55enVGLOfbnZAXg51HNfqp2k4577vt22rfnPexFIOhy5/JwN0FGRzRkcTf7OA8Ri3p3dJr1A5UBVJkPFBLOYr9Wcuz0HquHgGsA/6sH5eeIz7lecx5gbNCLfbD36ymn5TBLrPinCK9qVNVvZkXyc8kfdrN83sKkKAUa7UN+Pb2+D13s9RkcaOQXXO6bzC0/6JKNzbBqHD8noSIEJ0UnpiexG+KkCPOu3WlWH9ie1F+CoAn0bVzA/4V5Kn1DwaCED36A0r06CdXc6Pi2o0EIB296qDEGlY6vBVZfyQ3u+3L3LUycWaA6YKmSt0bxFODuBojwsgR0uADaCL+KbAMUkBtA+oTQ7oWjF13lmBSREe0CirzMbF3TqvgOlbkcE4Cg1qww7wYZg187BmaZHdN9rQKt79TQSMCTOoAUu5kO1g4XN1thu9mDnyHTzNn8Ls3dSed4NG76IIgiAIgiAIgiAIgiAIgiCIP8c/NC8k1rt6tpEAAAAASUVORK5CYII=",
+    tagline: "Repurposing & clipping video otomatis",
+    desc: "Videotto AI adalah alat repurposing video: satu video panjang diubah menjadi banyak klip pendek lengkap dengan subtitle otomatis. Cocok untuk mengolah rekaman webinar, podcast, atau video YouTube menjadi konten TikTok, Reels, dan Shorts secara massal tanpa edit manual satu per satu.",
+    features: [
+      "Video panjang jadi banyak klip pendek",
+      "Subtitle otomatis",
+      "Format siap TikTok/Reels/Shorts",
+      "Produksi konten massal lebih cepat",
+    ],
+    plans: [
+      { group: "Videotto AI", info: 'Harga dan durasi tanya admin.',
+        items: [
+          { d: 'Paket Premium', p: null, f: 'Tanya admin' },
+        ] },
+    ],
+    notes: [
+      "Cocok untuk kreator dan bisnis yang mengolah ulang konten video",
+      'Harga dan ketersediaan tanya admin',
+    ],
+  },
+
+  {
+    id: "weshop", name: "WeShop AI", cat: 'ai', domain: "weshop.ai",
+    logo: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAflBMVEX///91MP769//49P+AQf5+Pf6XY/6DRf6yi/7Ruv95Nv7z7f+pfv6vhv7h0v/AoP/k1v/Gqv/dzP+NVf7w6f/s4v/Wwf/Kr/+1kP6UX/6dbP6+nf+QWf6ZZ/7byP+fcP65l/7Dpf/Msv+kdv7Xw//SvP/p3v+mev6ITP6wif6r/T+pAAABfUlEQVQ4jZVTWZuDIAwED7zRWu96YG273f//BzcQrOA+7Ld5aAMzJMMQCflH1DzRWdP8RpOUQvisdQhxAzpUJ7z1qQ5vJR38PW38To0IYko3G3cC2M+4w/MeOfGpQwt7D0y5oqQnBRml/WchqyU2XowG4QJ4a+NlTA/ZiUfpaON1jMKGqCyLWtrBbYLc2sxremleOgYBLBK2ETKuq6txF1YzIZW4nij+7ajAnMMwbw0n7fuARULZtlPW3SCN1MXzUTImPIa1A5aGsXHFQhqWIyO1egeTUEa+wBFfsysR2PpUn3VviHY1wjcocqQq+cR7w7JSj3Bz+dzKjqo2POwiJeRKpQ8KA7xupO2GyWKEzEb76YUPpsdjkC1etn1LgYCaCDh6UQO6cJfMnYeUr2jU4rBTf8xXEcZ7oTeIqX1l2wK/zpnxroijPgTQlMs12zqRMcMHr1dUIY8ttsq4Hz95h4WFAQ932OAMqR+bk+ibMTZk+WMfouqZhs2++CN+ADYcEmplrf2vAAAAAElFTkSuQmCC",
+    tagline: "Foto produk & model AI untuk e-commerce",
+    desc: "WeShop AI adalah studio kreatif AI khusus e-commerce dan fashion: membuat foto produk, model AI, dan virtual try-on tanpa sesi foto mahal. Kamu bisa mengganti background, menempatkan produk pada model, mencoba pakaian secara virtual, dan menghasilkan visual katalog yang rapi untuk marketplace dan iklan — semua dari foto produk biasa.",
+    features: [
+      "Foto produk & model AI tanpa sesi foto",
+      "Virtual try-on untuk fashion",
+      "Ganti background & rapikan visual katalog",
+      "Cocok untuk marketplace dan iklan",
+    ],
+    plans: [
+      { group: "WeShop AI", info: 'Harga dan durasi tanya admin.',
+        items: [
+          { d: 'Paket Premium', p: null, f: 'Tanya admin' },
+        ] },
+    ],
+    notes: [
+      "Cocok untuk seller online, brand fashion, dan tim marketing",
+      'Harga dan ketersediaan tanya admin',
+    ],
+  },
+
+  {
+    id: "colab", name: "Google Colab AI", cat: 'ai', domain: "colab.research.google.com",
+    logo: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAFAklEQVRYhbVXW2xUVRRde99hpp3pdFKehYJiLZTysDyMPCSm0qAIajB+oNFEjP1AMdoETUBDAgZQJHw0GqMoIRp8kBhjNDRAgy9SBIqBQmgk0AEkLS2F0qGd6bQz52w/5nnn3rZTxPV179777LXOuefusw8hS2it8wE8KSJLAJQDKAbgjbtvA7gEoJGIDgPYz8y3s809FHGpUmqPUqpXsoRSKqSU2q21nnLHxCLiVkrtVEpFsyW2ERJRSu3QWucOd9ZTlVLn7pTYRsgZrXWJHRfZkM8VkYPMPDrTp661oO/XQ4icOonoFT90oAsQAef7YNxbDGf5XLgql8EommQ3qQ5mfoyITg8oQGs9VUTqM8lVWyuCuz5C35FfAJHBl48Irocr4FnzJozCCRYRRLSImS9aBGitPSJygpmnpw8K19Wip2Y7JNw7OHGmjlw3vOvehatiaaaIs0Q0n5l7AYATDhF5L5M89N2X6N6+adjkACC9IfQ3/GmxM/MsEdmcFBpXVSoi55jZSDjCdbXo3r7JNrmjuATOhxbBGF8EEEG1tqC/4SiizReSMTkrnoG3ej1Alm0GrXWUiMqY+SIBgFJqDzOvTgSoay24VfU8pC9sGmiML0Je9Xo45823FdZ/8hi6d26Fa3EF8taus41JE7HbMIwqEhGf1rqNmXMSzmDNGwj9fMw0YETZTPi21YC8XkuydEgoCHJ7Bo2JCwgRUSGLyIp0cun1w1W2C64HO5LBPHIU8rfsHJIcQFbkAMDMbgDLWWK1PTWD9n2AoeFe2gLPyssgp8DzylqwryCrxMOBiCxxIHawpIydvyWfnWVdcBTlwVm57K6Tx1HuQOxUSwkINpkijCkLAIdjwAyV24JZs21c6ULFdFOuYkbqSI0h0mF6pVzbEn5HaO2yVFEf2wX+X+iPWss4I9ZMpDBijOlVQhdwt+BxWYpSwIFYJzMqYaG8GZDO9mREW1cTxuooRrD9Pjj8jv1vd6lDo+pzcwkf57MI8DOAxnQLFTyafD7QNxHPtRaj9vLvtiSD4USzstimjjcyTY0c7+FSAsatQgQO7Oh5AJu75yIMA5+c/QY3w11Zk/eEBd8fj5hs94xmFGasABEdZgD7tdbJtaLcyfjMswE/hCcnAzvDAVT/sQ2B/u4hySMK2PJjHzqD5g33RLn5E8ZLcS3Hu9dv052rZq2B25FjGvD3LT9ePPg2jrT+NSD5ha4reHX/PjT4+032kR7CU3Mse+hrIupJHMdTRKSJObXTDlw5go3HamyJJucXYWHhHEzKKwQR4XrvTZy63oTGG+chEBjhErjbXwdFY+V787M5WFya+v5a60j8OG5OfhSl1A5mfiudaO/5n1Bz+qsBZzwYSHmR2/4aXp5XjtWPOE0+rfUHhmFsANJaMhFxa62PM/PM9OBD/9Rja8OnCEWH1xUZZKCq7AVUzXo6k7yRmRcQUdgkIO4sEZGjzGyqRm2hG/i4cS/qrtZDD9WUApg3dgaqZ7+EaQWmYwZa63ZmXkRE/oTNUhlEZLbW+lCmCAC4FuxA3dV6NLSfRXPgKm71BSAC+Fxe3OudgNljpqFy4kKUFtxnEaW1bieix5m50eK0CS5RSp25ixeT0yJSPCRxhohcpdSHSqnIfyDuV0q9LyI5QzMOvhpfKKWCwyAOKqV2aa3vHyq/tWceWIgXwHIxX899cXcAgB/x6zkR1RJRTzZ5/wXdyH6XrEznkwAAAABJRU5ErkJggg==",
+    tagline: "Notebook Python dengan GPU untuk ML",
+    desc: "Google Colab adalah lingkungan notebook Python di cloud untuk menulis dan menjalankan kode machine learning dan data science tanpa perlu komputer berspesifikasi tinggi. Paket berbayarnya memberi akses GPU/komputasi yang lebih besar dan sesi yang lebih panjang, cocok untuk training model, eksperimen AI, dan tugas kuliah yang berat di laptop biasa.",
+    features: [
+      "Notebook Python langsung di browser",
+      "GPU/komputasi lebih besar untuk training ML",
+      "Tidak membebani laptop pribadi",
+      "Cocok untuk data science & eksperimen AI",
+    ],
+    plans: [
+      { group: "Google Colab AI", info: 'Harga dan durasi tanya admin.',
+        items: [
+          { d: 'Paket Premium', p: null, f: 'Tanya admin' },
+        ] },
+    ],
+    notes: [
+      "Cocok untuk mahasiswa, data scientist, dan praktisi ML",
+      'Harga dan ketersediaan tanya admin',
+    ],
+  },
+
+  {
+    id: "tripo", name: "Tripo AI", cat: 'ai', domain: "tripo3d.ai",
+    logo: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAYAAABXAvmHAAACnUlEQVRogdWaT4vTUBTFf5kZEcSNLl2MFcGVCGLX9eWzuLBLd24seUUZ8CMMRXDjxm8gFVIVZRgGC7py7UYRceMIdWFctB3a5v1vHkkOXGjam7xzzr03SduAGteAA+AYOAWKmuJ0weFgwcmKPWBYI2FbDBccldgHPjSApC3eLbiWnP/UAHKu8XGzEg8aQMo3DgES4Bzwd7MkLcH1XeAFcLNuJoG4lAA/gct1MwnE9wT4x7yV2ogiYT4QrYX2omDCxQtV05jj9x//fYIrMJuG7GXHk0N4cwJvT9zyd1ySpJTkeV5aKAYe3YfxCAZ9t/xdQJoSpJRkWUan0yFJEiaTCTB36G4Xrl7ZjrAOvS7kx/D1mznPqQJLZFm2tv04UhWWeHjPnmOdgaJY/3g4HCKlPNse9KF3x7xIr1t+z6XHXx/B02f2POM9hwpCCOd7lkGfYjYtx6Bf2T2ROSHP85KAPM+bQt5+IRNClM5AAGmang20DuORun3O3y6voYLt+EtYVaqqUMyHoxL3VZBSVtNCQCGE8F5ERX42LedJKb3N8RZgqoJqoF3d15H3cN9dgK4KqoEej8Jbx9N9dwEmxzar0OuGt46n+34CdK1kq0KEwQ0X4DPQg/5ciKv7AeT9BeiqoGolnzYMdD9MgM9Au4oPJB8mwOSkqQoR3A8XoHPTVIUI5LcT4DPQIRWLLkBXhaJY7+lIrVONANNACyG0n2+KrE2AyWETKnK/GgGgv6+JTL7w+lJvQpqmVR3KG5W5oRvoWO5TZQu5iIhAvnoBUB7q5Rkpxlqt/3l9B/hVN4st8GMHGNfNYgu8SoAbwJe6mQTi1vLFcyIMWOR4uapkD/jcAFKuMUXx79I+cNQAcrZ4j+JRg9VKtPZhj1W05nGb/9lUqK+34kR8AAAAAElFTkSuQmCC",
+    tagline: "Buat model 3D dari teks atau gambar",
+    desc: "Tripo AI mengubah teks atau gambar menjadi model 3D yang siap dipakai, tanpa keahlian modeling manual. Hasilnya bisa digunakan untuk game, animasi, desain produk, sampai cetak 3D, dan bisa diekspor ke format umum untuk diolah lagi di software 3D lain. Cara cepat membuat aset 3D dari ide atau sketsa.",
+    features: [
+      "Model 3D dari prompt teks atau gambar",
+      "Siap untuk game, animasi, dan desain produk",
+      "Ekspor ke format 3D umum",
+      "Tanpa keahlian modeling manual",
+    ],
+    plans: [
+      { group: "Tripo AI", info: 'Harga dan durasi tanya admin.',
+        items: [
+          { d: 'Paket Premium', p: null, f: 'Tanya admin' },
+        ] },
+    ],
+    notes: [
+      "Cocok untuk developer game, desainer 3D, dan kreator aset",
+      'Harga dan ketersediaan tanya admin',
+    ],
+  },
+
+  {
+    id: "venice", name: "Venice AI", cat: 'ai', domain: "venice.ai",
+    logo: "data:image/png;base64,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",
+    tagline: "AI privat & minim sensor, multi-model",
+    desc: "Venice AI adalah platform AI yang menonjolkan privasi dan kebebasan: chat, generate gambar, video, dan audio dari banyak model populer maupun open-source dalam satu tempat, dengan pendekatan minim sensor dan tanpa menyimpan data percakapan untuk model privatnya. Cocok untuk pengguna yang ingin fleksibilitas model sekaligus kendali atas privasi.",
+    features: [
+      "Chat, gambar, video, dan audio multi-model",
+      "Menekankan privasi, minim sensor",
+      "Banyak pilihan model dalam satu akun",
+      "Cocok untuk kreasi tanpa banyak batasan",
+    ],
+    plans: [
+      { group: "Venice AI", info: 'Harga dan durasi tanya admin.',
+        items: [
+          { d: 'Paket Premium', p: null, f: 'Tanya admin' },
+        ] },
+    ],
+    notes: [
+      "Cocok untuk pengguna yang mengutamakan privasi dan kebebasan kreasi",
+      'Harga dan ketersediaan tanya admin',
+    ],
+  },
+
+  {
+    id: "academi", name: "Academi (Cek Turnitin & AI)", cat: 'ai', domain: "academi.cx",
+    logo: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAIAAAACACAMAAAD04JH5AAAAY1BMVEUAAAD////w8PCUlJT6+vp2dna/v7+ysrIFBQWcnJypqana2tqXl5ff39+goKDU1NQ1NTWIiIgjIyNAQEC4uLgcHBzo6OgtLS07Ozt9fX0XFxdwcHBGRkZSUlKOjo5eXl7JycnJ0zX4AAACgUlEQVR4nO2aa5eCIBBAwZQ0M81XWm35/3/l2stAQGxl2D175vYt5cydcUDJCEEQBEEQBEEQBPmvhL8tAEyRetPUZZABxq9iaiYJwOJn6Yz4PRugRsjm5H9nDRK/mpn/DYirUCTz49PEfifO6j/AEjSfxafM8oo09F+9G9gI7PoPqweB2mp4kg/9N93fzdAnntX4XP8ZJlhWQwjk3PU3zfA1gEDB959JYGVf4CDMf/cCB3H9cy4wXv9cC+Tj9cexQCGtf24Fcvn+U7oUUD1/uKxAo7r/7twJKJ8/vLMzgbMqf+/LNMyeQHC/ya4FLubnHICl+APC0L1AxBgrS/bk6lxgJ06RyrVAKcTfEtc9sBHiR8SxQLiW8rcpcG2DF61y9onx/YhYFQgJo/4LmuaKUxT1tyzAERfSGcJxf/X6GkiAxqMahOr84QRo2giHVf0HK0CTgy6+H3ED4QRoWg1HdfWHFaDJqxPF/tsKAyEFaHy8H5rIH1iApv2KFIrr//gRDVbgVgN9/7kQoJ18/4MWKK++UoVK/QckwEirM5DqDyRATmoDRf6EbCEElDWQ++8OSAUI2csGyvzBBKSroMkfTmBcA118CIHnL54Bb7DSDoQT4GqgrT+swNtAnz+swPMqTOUPLPCowWR8YIHbbJyqPwFZCYXf/VtDfOgKmEEBFICeBUYi6wJdZT6bY2NdwJN35hMcO+sC0s58kmHXsFzgvQGLo2AWp9OlGwYtfXEZkj1948+EG7L81e2XR5fQLgzf05mj6EkacwAT2ZISWCgAEbrgQ0xvlmZy+WkNyqMdAXL98F8LD7y9pfA9h4BpN+cakpXptRKCIAiCIAiCIAjyR/gGnuId2K3axBsAAAAASUVORK5CYII=",
+    tagline: "Cek kemiripan & deteksi AI untuk tugas",
+    desc: "Academi adalah layanan cek tugas/makalah yang menggabungkan laporan kemiripan ala Turnitin dan deteksi tulisan AI dalam satu tempat. Kamu bisa memeriksa dokumen sebelum dikumpulkan untuk melihat bagian yang mirip sumber lain dan seberapa besar teks terdeteksi AI, lalu memperbaikinya lebih dulu. Paket privatnya tanpa batas cek bulanan, dengan batas harian yang reset tiap hari.",
+    features: [
+      "Laporan kemiripan + deteksi tulisan AI sekaligus",
+      "Cek sebelum tugas dikumpulkan",
+      "Tanpa batas bulanan, batas harian reset tiap hari",
+      "Cocok untuk makalah, skripsi, dan karya ilmiah",
+    ],
+    plans: [
+      { group: "Academi (Cek Turnitin & AI)", info: 'Harga dan durasi tanya admin.',
+        items: [
+          { d: 'Paket Premium', p: null, f: 'Tanya admin' },
+        ] },
+    ],
+    notes: [
+      "Cocok untuk mahasiswa dan penulis karya ilmiah",
+      'Harga dan ketersediaan tanya admin',
+    ],
+  },
+
+  {
+    id: "nopecha", name: "NopeCHA (CAPTCHA Solver)", cat: 'ai', domain: "nopecha.com",
+    logo: "data:image/png;base64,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",
+    tagline: "Pemecah CAPTCHA otomatis via API/ekstensi",
+    desc: "NopeCHA adalah layanan pemecah CAPTCHA otomatis yang bekerja lewat ekstensi browser (Chrome/Firefox) atau API untuk kebutuhan otomasi. Paket Basic-nya menyediakan kuota solve harian yang besar, sehingga alur kerja yang sering terhalang CAPTCHA — misalnya pengujian web atau otomasi yang sah — bisa berjalan lebih lancar tanpa menyelesaikan tantangan manual berulang kali.",
+    features: [
+      "Solve CAPTCHA otomatis via ekstensi/API",
+      "Kuota solve harian besar",
+      "Untuk otomasi & pengujian web",
+      "Panduan integrasi tersedia",
+    ],
+    plans: [
+      { group: "NopeCHA (CAPTCHA Solver)", info: 'Harga dan durasi tanya admin.',
+        items: [
+          { d: 'Paket Premium', p: null, f: 'Tanya admin' },
+        ] },
+    ],
+    notes: [
+      "Cocok untuk developer dan pengguna otomasi web",
+      'Harga dan ketersediaan tanya admin',
+    ],
+  },
 ];
 
 /* Logo tambahan 30 produk KHUSUS AI (favicon resmi tiap domain, 23 Des 2026).
