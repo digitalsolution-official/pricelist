@@ -2786,6 +2786,46 @@ const APPS = [
       'Harga dan ketersediaan tanya admin',
     ],
   },
+
+  /* Jastip Dalam Negeri (24 Des 2026) */
+  {
+    id: "jastip-dalam-negeri", name: "Jastip Dalam Negeri", cat: 'others', domain: '',
+    logo: "data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20128%20128%27%3E%3Cdefs%3E%3ClinearGradient%20id%3D%27g%27%20x1%3D%270%27%20y1%3D%270%27%20x2%3D%271%27%20y2%3D%271%27%3E%3Cstop%20offset%3D%270%27%20stop-color%3D%27%23f97316%27%2F%3E%3Cstop%20offset%3D%271%27%20stop-color%3D%27%23ec4899%27%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%27128%27%20height%3D%27128%27%20rx%3D%2728%27%20fill%3D%27url%28%23g%29%27%2F%3E%3Cpath%20d%3D%27M34%2046h60l-5%2052a8%208%200%200%201-8%207H47a8%208%200%200%201-8-7z%27%20fill%3D%27%23fff%27%2F%3E%3Cpath%20d%3D%27M48%2046v-6a16%2016%200%200%201%2032%200v6%27%20fill%3D%27none%27%20stroke%3D%27%23fff%27%20stroke-width%3D%279%27%20stroke-linecap%3D%27round%27%2F%3E%3C%2Fsvg%3E",
+    tagline: "Jasa titip belanja marketplace pakai voucher",
+    desc: "Jasa titip (jastip) belanja dalam negeri: kirim link barang dari marketplace, kami carikan voucher diskonnya (Shopee VIP+, Grab Unlimited, event khusus, atau pengguna baru) lalu pesanan diproses untukmu. Biaya admin menyesuaikan nominal akhir setelah dipotong voucher.",
+    features: [
+      "Voucher gratis ongkir: fee admin Rp1.000",
+      "Voucher khusus: admin mulai Rp3.000 sesuai nominal belanja",
+      "Kami carikan voucher diskon terbaik yang tersedia",
+      "Pembayaran via 2 QRIS (QRIS asli Shopee + QRIS toko untuk biaya admin)",
+    ],
+    plans: [
+      { group: "Voucher Gratis Ongkir", info: "Fee admin per transaksi.",
+        items: [
+          { d: "Fee Admin", p: 1000 },
+        ] },
+      { group: "Voucher Khusus", info: "Biaya admin berdasarkan nominal akhir setelah dipotong voucher.",
+        items: [
+          { d: "Belanja Rp1.000–300.000", p: 3000 },
+          { d: "Belanja Rp300.000–1.000.000", p: 5000 },
+          { d: "Belanja Rp1.000.000–3.000.000", p: 10000 },
+          { d: "Belanja Rp3.000.000–5.000.000", p: 15000 },
+          { d: "Belanja Rp5.000.000–7.000.000", p: 20000 },
+          { d: "Belanja Rp7.000.000–10.000.000", p: 25000 },
+          { d: "Di atas Rp10.000.000", p: null, f: "Metode pembayaran khusus, tanya admin" },
+        ] },
+    ],
+    notes: [
+      "Drop link barang dari marketplace mengikuti format jastip",
+      "Kami carikan voucher diskon (Shopee VIP+, Grab Unlimited, event khusus, atau pengguna baru)",
+      "Biaya admin disesuaikan berdasarkan nominal akhir setelah dipotong voucher",
+      "Pembayaran melalui 2 QRIS (QRIS asli dari Shopee + QRIS toko sebagai biaya admin)",
+      "Di atas Rp10.000.000 metode pembayaran khusus karena akan limit",
+      "Setelah dibayar, pesanan tidak bisa dibatalkan",
+      "Kesalahan toko di luar tanggung jawab kami. Apabila setelah dipesan barang tidak sampai, tidak sesuai, rusak, dll bisa diajukan pengembalian sesuai prosedur Shopee. Biaya pengembalian ditanggung customer",
+      "Hubungi owner untuk penawaran lebih lanjut: 089524046454",
+    ],
+  },
 ];
 
 /* Logo tambahan 30 produk KHUSUS AI (favicon resmi tiap domain, 23 Des 2026).
