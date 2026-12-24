@@ -56,7 +56,7 @@
         (i.f ? ' (' + i.f + ')' : '') + ' ×' + i.qty + ' = ' +
         (i.p == null ? 'Tanya Admin' : rupiah(i.p * i.qty));
     });
-    var text = STORE.waGreeting + '\n\nSaya mau order:\n' + lines.join('\n') +
+    var text = STORE.waGreeting + '\n\n' + lines.join('\n') +
       '\n\nTotal: ' + rupiah(total()) + (adaTanyaAdmin() ? ' + item tanya admin' : '') +
       '\n\nTerima kasih!';
     return 'https://wa.me/' + STORE.whatsapp + '?text=' + encodeURIComponent(text);
