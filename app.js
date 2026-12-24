@@ -191,13 +191,14 @@
           <ul class="feat">${app.features.map(f => `<li>${icon('check')}<span>${esc(f)}</span></li>`).join('')}</ul></div>` : ''}
 
         <div class="m-sec"><h5>Pilihan paket & harga</h5>
-          ${app.plans.map(g => `
+          ${app.plans.map((g, gi) => `
             <div class="plan">
               <div class="plan-h"><b>${esc(g.group)}</b>${g.info ? `<p>${esc(g.info)}</p>` : ''}</div>
-              ${g.items.map(i => `
+              ${g.items.map((i, ii) => `
                 <div class="row">
                   <div class="dur">${esc(i.d)}${i.f ? `<small>${esc(i.f)}</small>` : ''}</div>
                   <div class="price${i.p == null ? ' ask' : ''}">${rupiah(i.p)}</div>
+                  <button type="button" class="btn btn-cart" data-cart-add data-app-id="${app.id}" data-group-idx="${gi}" data-item-idx="${ii}" aria-label="Tambah ke keranjang">+ Keranjang</button>
                   <a class="btn btn-primary" target="_blank" rel="noopener" href="${waLink(orderText(g, i))}">Order</a>
                 </div>`).join('')}
             </div>`).join('')}
