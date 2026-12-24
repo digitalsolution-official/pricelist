@@ -251,3 +251,21 @@ mark{background:#ede9fe;color:var(--purple);border-radius:3px;padding:0 2px}
   .footer-inner{flex-direction:column;align-items:flex-start}
 }
 @media (max-width:360px){ .grid{grid-template-columns:1fr} }
+
+/* ---------- Testimoni anonim ---------- */
+.testi{padding:8px 0 56px}
+.testi h2{color:var(--ink);font-size:1.6rem;margin-bottom:4px}
+.testi-sub{margin-bottom:18px}
+.testi-form{background:#fff;border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow);padding:18px;margin-bottom:22px}
+.testi-form-row{display:flex;gap:10px;flex-wrap:wrap}
+.testi-form input[type="text"],.testi-form select,.testi-form textarea{padding:11px 14px;border:1px solid var(--line);border-radius:12px;background:#fff;font:inherit;color:inherit}
+.testi-form input[type="text"]{flex:1;min-width:200px}
+.testi-form textarea{width:100%;margin-top:10px;resize:vertical}
+.testi-form-foot{align-items:center;justify-content:space-between;margin-top:12px}
+.testi-hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.testi-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px}
+.testi-card{background:#fff;border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow);padding:16px 18px}
+.testi-stars{color:#f59e0b;letter-spacing:2px;margin-bottom:6px}
+.testi-msg{color:var(--text);white-space:pre-wrap;word-break:break-word}
+.testi-meta{color:var(--muted);font-size:.85rem;margin-top:10px}
+.testi-empty{color:var(--muted)}

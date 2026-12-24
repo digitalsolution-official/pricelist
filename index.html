@@ -27,6 +27,7 @@
       <nav class="nav-links">
         <a href="#katalog">Katalog</a>
         <a href="#cara-order">Cara Order</a>
+        <a href="#testimoni">Testimoni</a>
         <a href="#" class="btn btn-wa btn-sm" data-wa>
           <svg viewBox="0 0 24 24" class="ic"><use href="#i-wa"/></svg> Chat Admin
         </a>
@@ -100,6 +101,31 @@
     </div>
   </section>
 
+  <!-- ============ TESTIMONI ============ -->
+  <section class="container testi" id="testimoni">
+    <h2>Testimoni</h2>
+    <p class="muted testi-sub">Sudah pernah order? Tulis pengalamanmu — boleh anonim, tanpa nama asli.</p>
+    <form id="testiForm" class="testi-form">
+      <div class="testi-form-row">
+        <input type="text" name="name" maxlength="30" placeholder="Nama samaran (opsional)" autocomplete="off">
+        <select name="rating" aria-label="Rating">
+          <option value="5" selected>★★★★★</option>
+          <option value="4">★★★★☆</option>
+          <option value="3">★★★☆☆</option>
+          <option value="2">★★☆☆☆</option>
+          <option value="1">★☆☆☆☆</option>
+        </select>
+      </div>
+      <textarea name="message" maxlength="500" rows="3" placeholder="Tulis testimonimu di sini…" required></textarea>
+      <input type="text" name="website" class="testi-hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <div class="testi-form-row testi-form-foot">
+        <span id="testiStatus" class="muted" role="status"></span>
+        <button type="submit" class="btn btn-primary">Kirim Testimoni</button>
+      </div>
+    </form>
+    <div id="testiList" class="testi-grid"><p class="testi-empty">Memuat testimoni…</p></div>
+  </section>
+
   <!-- ============ FOOTER ============ -->
   <footer class="footer">
     <div class="container footer-inner">
@@ -149,5 +175,6 @@
   <script src="logos.js"></script>
   <script src="data.js"></script>
   <script src="app.js"></script>
+  <script src="testimoni.js"></script>
 </body>
 </html>

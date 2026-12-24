@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Kelola Testimoni — Digital Solution</title>
+<link rel="stylesheet" href="style.css">
+<style>
+  .admin-wrap{width:min(760px,100% - 40px);margin:40px auto 80px}
+  .admin-wrap h1{color:var(--ink);font-size:1.6rem;margin-bottom:6px}
+  .admin-bar{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0}
+  .admin-bar input{flex:1;min-width:220px;padding:11px 14px;border:1px solid var(--line);border-radius:12px;background:#fff}
+  .testi-row{background:#fff;border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow);padding:16px 18px;margin-bottom:12px;display:flex;gap:14px;justify-content:space-between;align-items:flex-start}
+  .testi-row .testi-stars{color:#f59e0b;letter-spacing:2px}
+  .testi-row p{margin:4px 0}
+  .btn-danger{background:#dc2626;color:#fff;flex:none}
+  .btn-danger:hover{background:#b91c1c}
+  #adminStatus{color:var(--muted);min-height:1.4em}
+</style>
+</head>
+<body>
+<div class="admin-wrap">
+  <h1>Kelola Testimoni</h1>
+  <p class="muted">Masukkan password admin untuk bisa menghapus testimoni. Password hanya disimpan di tab ini.</p>
+  <div class="admin-bar">
+    <input type="password" id="adminKey" placeholder="Password admin" autocomplete="current-password">
+    <button class="btn btn-primary" id="btnLogin" type="button">Masuk</button>
+    <button class="btn" id="btnRefresh" type="button">Refresh</button>
+  </div>
+  <p id="adminStatus"></p>
+  <div id="adminList"></div>
+  <p style="margin-top:24px"><a href="./">← Kembali ke pricelist</a></p>
+</div>
+<script>
+(function () {
+  var API = 'https://ds-testimoni.specialthings-history.workers.dev/api/testimoni';
+  var keyEl = document.getElementById('adminKey');
+  var listEl = document.getElementById('adminList');
+  var statusEl = document.getElementById('adminStatus');
+  keyEl.value = sessionStorage.getItem('dsAdminKey') || '';
+
+  function esc(s) {
+    return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+    });
+  }
+  function stars(n) {
+    n = Math.max(1, Math.min(5, n || 5));
+    return '★★★★★'.slice(0, n) + '☆☆☆☆☆'.slice(0, 5 - n);
+  }
+
+  function render(items) {
+    if (!items.length) { listEl.innerHTML = '<p class="muted">Belum ada testimoni.</p>'; return; }
+    listEl.innerHTML = items.map(function (t) {
+      return '<div class="testi-row"><div>' +
+        '<div class="testi-stars">' + stars(t.rating) + '</div>' +
+        '<p>' + esc(t.message) + '</p>' +
+        '<p class="muted"><strong>' + esc(t.name || 'Anonim') + '</strong> · ' + esc(t.created_at) + ' UTC</p>' +
+        '</div><button class="btn btn-sm btn-danger" data-del="' + esc(t.id) + '" type="button">Hapus</button></div>';
+    }).join('');
+    listEl.querySelectorAll('[data-del]').forEach(function (btn) {
+      btn.addEventListener('click', function () { hapus(btn.getAttribute('data-del'), btn); });
+    });
+  }
+
+  function load() {
+    statusEl.textContent = 'Memuat…';
+    fetch(API).then(function (r) { return r.json(); }).then(function (d) {
+      render(d.testimoni || []);
+      statusEl.textContent = (d.testimoni || []).length + ' testimoni tampil di website.';
+    }).catch(function () { statusEl.textContent = 'Gagal memuat testimoni.'; });
+  }
+
+  function hapus(id, btn) {
+    var key = keyEl.value.trim();
+    if (!key) { statusEl.textContent = 'Isi password admin dulu.'; keyEl.focus(); return; }
+    if (!confirm('Hapus testimoni ini? Tidak bisa dibatalkan.')) return;
+    btn.disabled = true;
+    fetch(API + '/' + id, { method: 'DELETE', headers: { 'x-admin-key': key } })
+      .then(function (r) { return r.json().then(function (d) { return { ok: r.ok, d: d }; }); })
+      .then(function (res) {
+        if (!res.ok || !res.d.ok) throw new Error(res.d.error || 'Gagal menghapus');
+        statusEl.textContent = 'Testimoni terhapus.';
+        load();
+      }).catch(function (err) {
+        statusEl.textContent = err.message;
+        btn.disabled = false;
+      });
+  }
+
+  document.getElementById('btnLogin').addEventListener('click', function () {
+    sessionStorage.setItem('dsAdminKey', keyEl.value.trim());
+    statusEl.textContent = 'Password disimpan di tab ini. Klik Hapus pada testimoni yang mau dibuang.';
+    load();
+  });
+  document.getElementById('btnRefresh').addEventListener('click', load);
+  load();
+})();
+</script>
+</body>
+</html>
