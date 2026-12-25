@@ -863,8 +863,14 @@ const APPS = [
     plans: [
       { group: 'HBO Max Sharing', info: 'Akun seller.',
         items: [
-          { d: '1 Bulan', p: 25000, f: 'Standar — 1080p' },
-          { d: '1 Bulan', p: 35000, f: 'Ultimate — 4K UHD' },
+          { d: '7 Hari', p: 25000, f: 'Standar Sharing — 1080p' },
+          { d: '7 Hari', p: 35000, f: 'Standar Antilimit — 1080p' },
+          { d: '1 Bulan', p: 35000, f: 'Standar Sharing — 1080p' },
+          { d: '1 Bulan', p: 45000, f: 'Standar Antilimit — 1080p' },
+          { d: '7 Hari', p: 30000, f: 'Ultimate Sharing — 4K UHD' },
+          { d: '7 Hari', p: 40000, f: 'Ultimate Antilimit — 4K UHD' },
+          { d: '1 Bulan', p: 40000, f: 'Ultimate Sharing — 4K UHD' },
+          { d: '1 Bulan', p: 50000, f: 'Ultimate Antilimit — 4K UHD' },
         ] },
     ],
     notes: [
