@@ -1506,8 +1506,8 @@ const APPS = [
         items: [
           { d: '1 Tahun', p: 25000,  f: 'Lightroom Mobile' },
           { d: '1 Bulan', p: 30000,  f: 'Adobe Express' },
-          { d: '1 Bulan', p: 250000, f: 'Creative Cloud' },
-          { d: '1 Bulan', p: 350000, f: 'Creative Cloud Private' },
+          { d: '1 Bulan', p: 180000, f: 'Creative Cloud Sharing' },
+          { d: '1 Bulan', p: 250000, f: 'Creative Cloud Private' },
         ] },
     ],
     notes: [
