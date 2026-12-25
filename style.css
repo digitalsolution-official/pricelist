@@ -300,3 +300,9 @@ mark{background:#ede9fe;color:var(--purple);border-radius:3px;padding:0 2px}
 .cart-checkout{width:100%}
 .cart-checkout.disabled{opacity:.45;pointer-events:none}
 .cart-clear{display:block;margin:12px auto 0;background:none;border:0;color:var(--muted);cursor:pointer;font-size:.88rem;text-decoration:underline}
+
+/* ---------- Promo banner ---------- */
+.promo-banner{background:linear-gradient(90deg,#b91c1c,#dc2626 45%,#15803d);color:#fff;text-align:center;padding:10px 16px;font-size:.95rem;display:flex;gap:10px;align-items:center;justify-content:center;flex-wrap:wrap}
+.promo-badge{background:#fff;color:#b91c1c;font-weight:800;font-size:.75rem;letter-spacing:.06em;padding:3px 10px;border-radius:999px}
+.cart-row{display:flex;justify-content:space-between;color:var(--muted);font-size:.92rem;margin-bottom:2px}
+.cart-row.disc{color:#15803d;font-weight:700}
