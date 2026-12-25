@@ -15,10 +15,12 @@
   function save() { try { localStorage.setItem(KEY, JSON.stringify(cart)); } catch (e) {} }
   function count() { return cart.reduce(function (n, i) { return n + i.qty; }, 0); }
   var PROMO_DISKON = 0.2; // Promo Nataru 20% tanpa minimum belanja
+  var PROMO_END = new Date('2026-12-25T19:58:00+07:00').getTime(); // berakhir 10 jam sejak 09.58 WIB
+  function promoAktif() { return Date.now() < PROMO_END; }
   function subtotal() {
     return cart.reduce(function (n, i) { return n + (i.p == null ? 0 : i.p * i.qty); }, 0);
   }
-  function diskon() { return Math.round(subtotal() * PROMO_DISKON); }
+  function diskon() { return promoAktif() ? Math.round(subtotal() * PROMO_DISKON) : 0; }
   function total() { return subtotal() - diskon(); }
   function adaTanyaAdmin() { return cart.some(function (i) { return i.p == null; }); }
 
@@ -145,6 +147,29 @@
     btn.disabled = true;
     setTimeout(function () { btn.textContent = old; btn.disabled = false; }, 900);
   });
+
+  /* Hitung mundur promo di banner */
+  var cdEl = document.getElementById('promoCountdown');
+  var bannerEl = document.querySelector('.promo-banner');
+  function tickPromo() {
+    var sisa = PROMO_END - Date.now();
+    if (sisa <= 0) {
+      if (bannerEl) bannerEl.style.display = 'none';
+      var row = overlay.querySelector('.cart-row.disc');
+      if (row) row.style.display = 'none';
+      render();
+      return;
+    }
+    if (cdEl) {
+      var d = Math.floor(sisa / 1000);
+      var j = String(Math.floor(d / 3600)).padStart(2, '0');
+      var m = String(Math.floor(d % 3600 / 60)).padStart(2, '0');
+      var dt = String(d % 60).padStart(2, '0');
+      cdEl.textContent = j + ':' + m + ':' + dt;
+    }
+    setTimeout(tickPromo, 1000);
+  }
+  tickPromo();
 
   render();
 })();
