@@ -49,10 +49,10 @@
     e.preventDefault();
     var btn = form.querySelector('button[type="submit"]');
     var data = {
-      name: form.name.value.trim(),
-      message: form.message.value.trim(),
-      rating: parseInt(form.rating.value, 10) || 5,
-      website: form.website.value
+      name: form.elements.namedItem('name').value.trim(),
+      message: form.elements.namedItem('message').value.trim(),
+      rating: parseInt(form.elements.namedItem('rating').value, 10) || 5,
+      website: form.elements.namedItem('website').value
     };
     if (data.message.length < 3) {
       statusEl.textContent = 'Tulis pesan testimoninya dulu ya.';
@@ -68,7 +68,7 @@
       .then(function (res) {
         if (!res.ok || !res.d.ok) throw new Error(res.d.error || 'Gagal mengirim');
         form.reset();
-        form.rating.value = '5';
+        form.elements.namedItem('rating').value = '5';
         statusEl.textContent = 'Makasih! Testimonimu sudah tampil di bawah.';
         load();
       }).catch(function (err) {
